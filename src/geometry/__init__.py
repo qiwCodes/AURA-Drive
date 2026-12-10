@@ -1,0 +1,91 @@
+"""Offline camera and ground-plane geometry for AURA Drive."""
+
+from .camera_model import (
+    CalibrationStatus,
+    CameraIntrinsics,
+    CameraProfile,
+    RectificationStatus,
+    load_camera_registry,
+    make_missing_camera_profile,
+    parse_kitti_raw_calib,
+    parse_kitti_tracking_calib,
+)
+from .coordinate_frames import (
+    R_CAMERA_FROM_COMMA_DEVICE,
+    R_CAMERA_FROM_VEHICLE_NOMINAL,
+    R_VEHICLE_FROM_CAMERA_NOMINAL,
+    R_VEHICLE_FROM_COMMA_DEVICE,
+    CoordinateFrame,
+    kitti_cam_to_vehicle,
+    kitti_velo_to_vehicle,
+    validate_rotation_matrix,
+    vehicle_to_kitti_cam,
+)
+from .ground_plane import GroundPlane, horizon_row_for_column
+from .ipm import BEVGridSpec, IPMTransformer
+from .projection import (
+    ProjectionResult,
+    camera_ray_to_vehicle_ray,
+    compute_valid_projection_mask,
+    pixel_to_camera_ray,
+    project_pixel_to_ground,
+    project_pixels_to_ground_batch,
+    project_vehicle_to_image,
+)
+from .transforms import (
+    RigidTransform,
+    camera_extrinsics_from_mount,
+    euler_zyx_from_rotation,
+    normalize_quaternion_wxyz,
+    quaternion_wxyz_from_rotation,
+    rotation_from_euler_zyx,
+    rotation_from_quaternion_wxyz,
+)
+from .uncertainty import (
+    SpatialUncertaintyEstimate,
+    UncertaintyConfig,
+    compute_empirical_coverage,
+    propagate_ground_projection_uncertainty,
+)
+
+__all__ = [
+    "BEVGridSpec",
+    "CalibrationStatus",
+    "CameraIntrinsics",
+    "CameraProfile",
+    "CoordinateFrame",
+    "GroundPlane",
+    "IPMTransformer",
+    "ProjectionResult",
+    "R_CAMERA_FROM_COMMA_DEVICE",
+    "R_CAMERA_FROM_VEHICLE_NOMINAL",
+    "R_VEHICLE_FROM_CAMERA_NOMINAL",
+    "R_VEHICLE_FROM_COMMA_DEVICE",
+    "RectificationStatus",
+    "RigidTransform",
+    "SpatialUncertaintyEstimate",
+    "UncertaintyConfig",
+    "camera_extrinsics_from_mount",
+    "camera_ray_to_vehicle_ray",
+    "compute_empirical_coverage",
+    "compute_valid_projection_mask",
+    "euler_zyx_from_rotation",
+    "horizon_row_for_column",
+    "kitti_cam_to_vehicle",
+    "kitti_velo_to_vehicle",
+    "load_camera_registry",
+    "make_missing_camera_profile",
+    "normalize_quaternion_wxyz",
+    "parse_kitti_raw_calib",
+    "parse_kitti_tracking_calib",
+    "pixel_to_camera_ray",
+    "project_pixel_to_ground",
+    "project_pixels_to_ground_batch",
+    "project_vehicle_to_image",
+    "propagate_ground_projection_uncertainty",
+    "quaternion_wxyz_from_rotation",
+    "rotation_from_euler_zyx",
+    "rotation_from_quaternion_wxyz",
+    "validate_rotation_matrix",
+    "vehicle_to_kitti_cam",
+]

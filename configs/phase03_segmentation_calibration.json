@@ -1,0 +1,13 @@
+{
+  "schema_version": "3.0.0",
+  "model_id": "mobilenet_v3_large_unet",
+  "checkpoint_sha256": "b3f3aa45a38063a01b77d1a6dff90c6eabc793c3b65ed7fb41aa20a47621016f",
+  "method": "temperature_scaling",
+  "temperature": 1.2365035024155127,
+  "fit_split": "data/processed/splits/val.json (987 device-disjoint frames)",
+  "fit_sample_count": 4000000,
+  "fit_nll_before": 0.06565428011447524,
+  "fit_nll_after": 0.062452253046465234,
+  "argmax_preservation_verified": true,
+  "notes": "Post-hoc scalar temperature fitted strictly on comma10k val.json; frozen Phase 01 weights untouched. Calibrated confidence does not guarantee correctness, OOD detection, or driving safety."
+}

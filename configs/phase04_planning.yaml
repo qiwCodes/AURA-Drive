@@ -1,0 +1,95 @@
+# AURA Drive — Phase 04 Uncertainty-Aware Planning Engine Configuration (FROZEN BEFORE HELD-OUT EVAL)
+schema_version: "4.0.0"
+config_version: "phase04-frozen-v1.0"
+phase: "phase04"
+seed: 42
+research_provenance: "SIMULATION_ONLY_EXPERIMENTAL_PLANNING"
+
+vehicle:
+  length_m: 4.50
+  width_m: 1.85
+  wheelbase_m: 2.70
+  front_overhang_m: 0.90
+  rear_overhang_m: 0.90
+  max_steer_rad: 0.55
+  max_curvature_rad_per_m: 0.22
+
+kinematic_limits:
+  max_speed_mps: 16.0
+  max_accel_mps2: 2.5
+  max_comfort_decel_mps2: 3.0
+  max_emergency_decel_mps2: 5.5
+  max_lateral_accel_mps2: 2.8
+  max_jerk_mps3: 4.0
+
+eligibility:
+  required_coordinate_frame: "vehicle_x_forward_y_left_z_up"
+  max_component_age_sec: 0.45
+  max_component_frame_lag: 5
+  max_object_age_sec: 0.45
+  min_corridor_half_width_m: 1.25
+  supported_maneuvers: ["lane_follow"]
+  allow_degraded_cautious_planning: true
+  degraded_speed_cap_mps: 6.0
+  unresolved_object_speed_cap_mps: 5.5
+
+occupancy:
+  x_min_m: -5.0
+  x_max_m: 55.0
+  y_min_m: -14.0
+  y_max_m: 14.0
+  resolution_m: 0.40
+  default_reliable_range_m: 26.0
+  uncertainty_envelope_scale: 1.0
+  min_inflation_margin_m: 0.25
+  max_inflation_margin_m: 3.50
+  enable_occlusion_shadows: true
+  treat_semantic_road_as_known_free: false
+
+motion_prediction:
+  horizon_sec: 4.0
+  dt_sec: 0.20
+  default_hypothesis: "bounded_alternative"
+  unknown_velocity_max_speed_mps: 2.5
+  bounded_longitudinal_accel_mps2: 2.0
+  bounded_lateral_speed_mps: 0.6
+  predicted_track_extra_margin_m: 0.35
+  max_prediction_uncertainty_m: 4.0
+
+behavior:
+  min_state_dwell_steps: 2
+  recovery_clean_frames_required: 3
+  lead_follow_range_m: 34.0
+  lead_lateral_band_m: 1.9
+  desired_time_headway_sec: 1.8
+  min_standstill_gap_m: 5.0
+  slowdown_clearance_m: 14.0
+  stop_trigger_gap_m: 7.5
+  hold_speed_threshold_mps: 0.35
+  unknown_ahead_slowdown_margin_m: 8.0
+
+trajectory_lattice:
+  horizon_sec: 4.0
+  dt_sec: 0.20
+  lateral_offsets_m: [-1.4, -0.7, 0.0, 0.7, 1.4]
+  lateral_durations_sec: [2.5, 4.0]
+  speed_scale_factors: [1.0, 0.75, 0.5, 0.25, 0.0]
+  min_candidate_points: 10
+  collision_substep_m: 0.45
+  footprint_safety_buffer_m: 0.20
+  unknown_space_stopping_margin_m: 2.5
+
+cost_weights:
+  reference_deviation: 1.1
+  progress: 3.2
+  smoothness: 1.0
+  clearance: 1.4
+  accel_jerk: 0.7
+  behavior_consistency: 0.8
+  unknown_space_proximity: 1.8
+
+fallback:
+  deadline_ms: 40.0
+  fallback_decel_mps2: 4.0
+  min_fallback_clearance_m: 0.10
+  terminate_if_fallback_infeasible: true

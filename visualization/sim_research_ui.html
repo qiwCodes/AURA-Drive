@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AURA Drive — Phase 05 Closed-Loop Simulation Research Interface</title>
+<style>
+  :root {
+    --bg: #080c12;
+    --panel: #0f1621;
+    --panel-alt: #131c2a;
+    --border: #1e2d42;
+    --border-hi: #2e4566;
+    --text: #e2e8f0;
+    --muted: #8b9bb4;
+    --accent: #38bdf8;
+    --emerald: #10b981;
+    --amber: #f59e0b;
+    --rose: #f43f5e;
+    --violet: #a78bfa;
+    --cyan: #22d3ee;
+    --mono: "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+    --sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 13px;
+    line-height: 1.4;
+    height: 100%;
+    overflow-x: hidden;
+  }
+
+  /* Persistent Non-Dismissible Research Safety Banner */
+  .safety-banner {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 16px;
+    background: linear-gradient(90deg, #1b1116 0%, #171b26 55%, #101926 100%);
+    border-bottom: 2px solid var(--amber);
+    font-family: var(--mono);
+  }
+  .banner-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .safety-badge {
+    background: var(--amber);
+    color: #0b0f14;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    padding: 3px 9px;
+    border-radius: 3px;
+    font-size: 11px;
+  }
+  .title-text {
+    font-weight: 700;
+    font-size: 13px;
+    color: #f8fafc;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    border: 1px solid var(--border-hi);
+    background: #142033;
+    color: var(--cyan);
+  }
+  .pill.live { border-color: var(--emerald); color: var(--emerald); background: rgba(16,185,129,0.12); }
+  .pill.replay { border-color: var(--violet); color: var(--violet); background: rgba(167,139,250,0.14); }
+  .pill.warn { border-color: var(--amber); color: var(--amber); background: rgba(245,158,11,0.14); }
+  .pill.danger { border-color: var(--rose); color: var(--rose); background: rgba(244,63,94,0.16); }
+
+  /* Control Toolbar */
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+  }
+  .ctrl-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding-right: 10px;
+    border-right: 1px solid var(--border);
+  }
+  .ctrl-group:last-child { border-right: none; }
+  .ctrl-label {
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+  }
+  select, input[type="number"], input[type="text"], textarea {
+    background: #0b111b;
+    color: var(--text);
+    border: 1px solid var(--border-hi);
+    border-radius: 4px;
+    padding: 4px 7px;
+    font-size: 12px;
+    font-family: var(--mono);
+  }
+  select:focus, input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+  button {
+    background: #162235;
+    color: var(--text);
+    border: 1px solid var(--border-hi);
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.12s, border-color 0.12s;
+  }
+  button:hover { background: #1e2f48; border-color: var(--accent); }
+  button:disabled { opacity: 0.4; cursor: not-allowed; }
+  button.primary { background: #0f4c3a; border-color: var(--emerald); color: #d1fae5; }
+  button.primary:hover { background: #14634c; }
+  button.warn-btn { background: #4a2e0b; border-color: var(--amber); color: #fef3c7; }
+  button.danger-btn { background: #4c1122; border-color: var(--rose); color: #ffe4e6; }
+
+  /* Overlay Toggle Strip */
+  .overlay-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 16px;
+    background: #0c121b;
+    border-bottom: 1px solid var(--border);
+    font-size: 11.5px;
+  }
+  .toggle-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    color: var(--muted);
+    user-select: none;
+  }
+  .toggle-chip input { accent-color: var(--accent); }
+  .swatch {
+    width: 9px; height: 9px; border-radius: 2px; display: inline-block;
+  }
+
+  /* 6-Panel Research Grid */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: 310px 330px;
+    gap: 10px;
+    padding: 10px 16px 14px;
+  }
+  @media (max-width: 1280px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto; }
+  }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 280px;
+  }
+  .panel-hdr {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 10px;
+    background: var(--panel-alt);
+    border-bottom: 1px solid var(--border);
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #cbd5e1;
+  }
+  .panel-hdr .sub {
+    font-family: var(--mono);
+    font-weight: 500;
+    font-size: 10.5px;
+    color: var(--muted);
+  }
+  .panel-body {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .img-stage {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #05080d;
+  }
+  canvas.viz-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    background: #060a10;
+  }
+  .panel-overlay-note {
+    position: absolute;
+    bottom: 6px;
+    left: 8px;
+    right: 8px;
+    background: rgba(8, 12, 18, 0.84);
+    border: 1px solid var(--border-hi);
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: #cbd5e1;
+    pointer-events: none;
+  }
+
+  /* Telemetry Panel */
+  .telemetry-wrap {
+    padding: 8px 10px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    height: 100%;
+  }
+  .metric-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .metric-card {
+    background: #0a1019;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 5px 7px;
+  }
+  .metric-card .k {
+    font-size: 10px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .metric-card .v {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 700;
+    color: #f8fafc;
+    margin-top: 1px;
+  }
+  .metric-card .v.ok { color: var(--emerald); }
+  .metric-card .v.warn { color: var(--amber); }
+  .metric-card .v.bad { color: var(--rose); }
+  .spark-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    height: 76px;
+  }
+  .spark-box {
+    background: #0a1019;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 4px 6px;
+    display: flex;
+    flex-direction: column;
+  }
+  .spark-box span {
+    font-size: 10px;
+    color: var(--muted);
+    font-family: var(--mono);
+  }
+  .spark-box canvas { width: 100%; flex: 1; }
+
+  /* Timeline & Event Log Panel */
+  .timeline-wrap {
+    padding: 8px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    height: 100%;
+  }
+  .scrubber-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .scrubber-row input[type="range"] {
+    flex: 1;
+    accent-color: var(--accent);
+  }
+  .event-log {
+    flex: 1;
+    overflow-y: auto;
+    background: #080d14;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-family: var(--mono);
+    font-size: 11px;
+  }
+  .event-row {
+    display: grid;
+    grid-template-columns: 58px 86px 1fr;
+    gap: 6px;
+    padding: 4px 8px;
+    border-bottom: 1px solid #121c2b;
+  }
+  .event-row.sev-warn { color: var(--amber); background: rgba(245,158,11,0.06); }
+  .event-row.sev-error { color: var(--rose); background: rgba(244,63,94,0.09); }
+  .event-row.sev-info { color: #cbd5e1; }
+
+  /* Modal for Scenario Editor & Fault Injection */
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 12, 0.78);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-card {
+    background: var(--panel);
+    border: 1px solid var(--border-hi);
+    border-radius: 8px;
+    width: min(680px, 94vw);
+    max-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .modal-hdr {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 10px 14px; background: var(--panel-alt); border-bottom: 1px solid var(--border);
+    font-weight: 700;
+  }
+  .modal-body {
+    padding: 14px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px;
+  }
+  .form-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;
+  }
+  .form-field { display: flex; flex-direction: column; gap: 4px; }
+  .form-field label { font-size: 11px; color: var(--muted); }
+  .modal-ftr {
+    display: flex; justify-content: flex-end; gap: 8px;
+    padding: 10px 14px; background: var(--panel-alt); border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<header class="safety-banner" id="safetyBanner">
+  <div class="banner-left">
+    <span class="safety-badge">SIMULATION ONLY — EXPERIMENTAL RESEARCH</span>
+    <span class="title-text">AURA Drive · Phase 05 Closed-Loop Research Simulator</span>
+    <span class="pill live" id="streamKindPill">LIVE SIMULATION</span>
+    <span class="pill" id="modePill">SIM_ORACLE</span>
+    <span class="pill" id="outcomePill">RUNNING</span>
+  </div>
+  <div class="banner-left">
+    <span class="pill" id="clockPill">t = 0.00 s · step 0 · RTF 0.00x</span>
+    <span class="pill" id="policyPill">deterministic_sim_time</span>
+  </div>
+</header>
+
+<section class="toolbar" aria-label="Simulation controls">
+  <div class="ctrl-group">
+    <span class="ctrl-label">Scenario</span>
+    <select id="scenarioSelect" style="max-width: 240px;"></select>
+    <button id="btnEditScenario" title="Edit active scenario parameters or load custom JSON">Edit / Load</button>
+  </div>
+
+  <div class="ctrl-group">
+    <span class="ctrl-label">Mode</span>
+    <select id="modeSelect">
+      <option value="sim_oracle">SIM_ORACLE</option>
+      <option value="sim_perception_synthetic">SIM_PERCEPTION_SYNTHETIC</option>
+      <option value="sim_neural_camera">SIM_NEURAL_CAMERA</option>
+    </select>
+  </div>
+
+  <div class="ctrl-group">
+    <span class="ctrl-label">Controllers</span>
+    <select id="latCtrlSelect" title="Lateral controller">
+      <option value="stanley">Lat: Stanley</option>
+      <option value="pure_pursuit">Lat: Pure Pursuit</option>
+      <option value="simple_reference">Lat: Simple Ref</option>
+    </select>
+    <select id="lonCtrlSelect" title="Longitudinal controller">
+      <option value="pid">Lon: PID</option>
+      <option value="proportional">Lon: P-Only</option>
+    </select>
+  </div>
+
+  <div class="ctrl-group">
+    <button id="btnStart" class="primary">Start</button>
+    <button id="btnPause" class="warn-btn">Pause</button>
+    <button id="btnResume">Resume</button>
+    <button id="btnStep">Step +1</button>
+    <button id="btnReset">Reset</button>
+  </div>
+
+  <div class="ctrl-group">
+    <span class="ctrl-label">Speed</span>
+    <select id="speedSelect">
+      <option value="0.25">0.25x</option>
+      <option value="0.5">0.5x</option>
+      <option value="1.0" selected>1.0x</option>
+      <option value="2.0">2.0x</option>
+      <option value="4.0">4.0x</option>
+    </select>
+    <span class="ctrl-label">Cam</span>
+    <select id="viewSelect">
+      <option value="chase_2_5d">2.5D Chase</option>
+      <option value="top_down_world">Top-Down World</option>
+      <option value="ego_hood">Ego Hood</option>
+    </select>
+  </div>
+
+  <div class="ctrl-group">
+    <span class="ctrl-label">Faults</span>
+    <select id="faultSelect">
+      <option value="perception_noise_burst">Perception Noise Burst</option>
+      <option value="perception_dropout">Perception Dropout (2s)</option>
+      <option value="latency_spike">Planner Latency Spike (70ms)</option>
+      <option value="planner_no_valid_plan">Forced No-Valid-Plan (1.5s)</option>
+      <option value="sensor_freeze">Sensor Freeze (1.5s)</option>
+      <option value="actor_occlusion">Actor Occlusion (2s)</option>
+    </select>
+    <button id="btnInjectFault" class="danger-btn">Inject</button>
+  </div>
+
+  <div class="ctrl-group">
+    <span class="ctrl-label">Replay</span>
+    <select id="replaySelect" style="max-width: 170px;">
+      <option value="">-- Live Mode --</option>
+    </select>
+    <button id="btnSaveReplay">Save Replay</button>
+  </div>
+</section>
+
+<section class="overlay-strip" aria-label="Overlay visibility">
+  <strong style="color:#94a3b8;">LAYERS:</strong>
+  <label class="toggle-chip"><input type="checkbox" id="ovGtActors" checked /><span class="swatch" style="background:#22d3ee;"></span>GT Actors (dashed)</label>
+  <label class="toggle-chip"><input type="checkbox" id="ovAiActors" checked /><span class="swatch" style="background:#f43f5e;"></span>AI Perceived Actors</label>
+  <label class="toggle-chip"><input type="checkbox" id="ovUncertainty" checked /><span class="swatch" style="background:#fb7185;"></span>Uncertainty</label>
+  <label class="toggle-chip"><input type="checkbox" id="ovCandidates" checked /><span class="swatch" style="background:#475569;"></span>Candidate Fan</label>
+  <label class="toggle-chip"><input type="checkbox" id="ovSelected" checked /><span class="swatch" style="background:#10b981;"></span>Selected Plan</label>
+  <label class="toggle-chip"><input type="checkbox" id="ovUnknown" checked /><span class="swatch" style="background:#f59e0b;"></span>Unknown Space</label>
+  <label class="toggle-chip"><input type="checkbox" id="ovTrail" checked /><span class="swatch" style="background:#38bdf8;"></span>Executed Ego Trail</label>
+  <label class="toggle-chip"><input type="checkbox" id="ovNeural" checked /><span class="swatch" style="background:#a78bfa;"></span>Neural Seg/Det Overlay</label>
+</section>
+
+<main class="grid">
+  <!-- Panel 1: Synthetic Front Camera -->
+  <section class="panel">
+    <div class="panel-hdr">
+      <span>1. SYNTHETIC FRONT CAMERA (VIRTUAL PINHOLE)</span>
+      <span class="sub" id="camMeta">640x480 · daylight · t=0.00s</span>
+    </div>
+    <div class="panel-body">
+      <img id="frontCameraImg" class="img-stage" alt="Synthetic front camera view" />
+      <div class="panel-overlay-note" id="camStatusNote">Awaiting live camera frame...</div>
+    </div>
+  </section>
+
+  <!-- Panel 2: Neural Perception & Detection Overlays -->
+  <section class="panel">
+    <div class="panel-hdr">
+      <span>2. NEURAL PERCEPTION &amp; DETECTION OVERLAYS</span>
+      <span class="sub" id="neuralMeta">Mode: SIM_ORACLE</span>
+    </div>
+    <div class="panel-body">
+      <img id="neuralOverlayImg" class="img-stage" alt="Neural perception overlay view" />
+      <div class="panel-overlay-note" id="neuralStatusNote">Switch to SIM_NEURAL_CAMERA to run frozen Phase 01-03 neural stack.</div>
+    </div>
+  </section>
+
+  <!-- Panel 3: Scientific BEV Perception & Planning -->
+  <section class="panel">
+    <div class="panel-hdr">
+      <span>3. SCIENTIFIC BEV PERCEPTION &amp; PLANNING</span>
+      <span class="sub" id="bevMeta">Ego frame · [-8,+52]m × [-16,+16]m</span>
+    </div>
+    <div class="panel-body">
+      <canvas id="bevCanvas" class="viz-canvas"></canvas>
+      <div class="panel-overlay-note" id="bevLegendNote">GT=dashed cyan · AI=solid coral · Plan=emerald · Fallback=amber</div>
+    </div>
+  </section>
+
+  <!-- Panel 4: 2.5D Simulation Environment -->
+  <section class="panel">
+    <div class="panel-hdr">
+      <span>4. 2.5D SIMULATION ENVIRONMENT</span>
+      <span class="sub" id="envMeta">View: 2.5D Chase · Render decoupled from physics</span>
+    </div>
+    <div class="panel-body">
+      <canvas id="envCanvas" class="viz-canvas"></canvas>
+    </div>
+  </section>
+
+  <!-- Panel 5: Planning & Controller Telemetry -->
+  <section class="panel">
+    <div class="panel-hdr">
+      <span>5. PLANNING &amp; CONTROLLER TELEMETRY</span>
+      <span class="sub" id="telemMeta">Planner SLA: 40 ms · Ctrl SLA: 5 ms</span>
+    </div>
+    <div class="panel-body">
+      <div class="telemetry-wrap">
+        <div class="metric-grid" id="metricGrid">
+          <div class="metric-card"><div class="k">Speed / Target</div><div class="v" id="mSpeed">--</div></div>
+          <div class="metric-card"><div class="k">Accel / Steer</div><div class="v" id="mActuator">--</div></div>
+          <div class="metric-card"><div class="k">CTE / Heading Err</div><div class="v" id="mTrack">--</div></div>
+          <div class="metric-card"><div class="k">Planner State</div><div class="v" id="mPlanState">--</div></div>
+          <div class="metric-card"><div class="k">Behavior / Ctrl</div><div class="v" id="mBehavior">--</div></div>
+          <div class="metric-card"><div class="k">Min Clearance</div><div class="v" id="mClearance">--</div></div>
+          <div class="metric-card"><div class="k">Plan / Ctrl Lat</div><div class="v" id="mLatency">--</div></div>
+          <div class="metric-card"><div class="k">Obs / Plan Age</div><div class="v" id="mAge">--</div></div>
+          <div class="metric-card"><div class="k">Deadlines / Coll</div><div class="v" id="mSafety">--</div></div>
+        </div>
+        <div class="spark-row">
+          <div class="spark-box">
+            <span>Speed (emerald) vs Target (cyan) [m/s]</span>
+            <canvas id="sparkSpeed"></canvas>
+          </div>
+          <div class="spark-box">
+            <span>Cross-Track Error [m] (amber) &amp; Plan Lat [ms] (violet)</span>
+            <canvas id="sparkCte"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Panel 6: Scenario Timeline & Event Log -->
+  <section class="panel">
+    <div class="panel-hdr">
+      <span>6. SCENARIO TIMELINE, REPLAY SCRUB &amp; EVENT LOG</span>
+      <span class="sub" id="timelineMeta">0 events</span>
+    </div>
+    <div class="panel-body">
+      <div class="timeline-wrap">
+        <div class="scrubber-row">
+          <button id="btnReplayBack" title="Step replay backward">&lt;</button>
+          <input type="range" id="timelineSlider" min="0" max="100" value="0" />
+          <button id="btnReplayFwd" title="Step replay forward">&gt;</button>
+          <span style="font-family:var(--mono);font-size:11px;min-width:92px;text-align:right;" id="sliderLabel">0 / 0</span>
+        </div>
+        <div class="event-log" id="eventLog"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Scenario Config Editor Modal -->
+<div class="modal-backdrop" id="editorModal">
+  <div class="modal-card">
+    <div class="modal-hdr">
+      <span>Scenario Parameter Editor &amp; Custom JSON Loader</span>
+      <button id="btnCloseModal">Close</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-grid">
+        <div class="form-field">
+          <label>Target Speed (m/s)</label>
+          <input type="number" id="edTargetSpeed" step="0.5" min="0" max="22" />
+        </div>
+        <div class="form-field">
+          <label>Duration (sec)</label>
+          <input type="number" id="edDuration" step="0.5" min="1" max="60" />
+        </div>
+        <div class="form-field">
+          <label>Initial Ego Lateral Offset d0 (m)</label>
+          <input type="number" id="edD0" step="0.05" min="-2.5" max="2.5" />
+        </div>
+        <div class="form-field">
+          <label>Initial Ego Speed v0 (m/s)</label>
+          <input type="number" id="edV0" step="0.5" min="0" max="20" />
+        </div>
+        <div class="form-field">
+          <label>Seed</label>
+          <input type="number" id="edSeed" step="1" min="0" />
+        </div>
+        <div class="form-field">
+          <label>Lighting Preset</label>
+          <select id="edLighting">
+            <option value="daylight">daylight</option>
+            <option value="overcast">overcast</option>
+            <option value="dusk">dusk</option>
+            <option value="glare">glare</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-field">
+        <label>Or paste custom Scenario JSON (optional — overrides fields above when non-empty)</label>
+        <textarea id="edCustomJson" rows="6" placeholder='{"scenario_id":"custom_01","road":{"road_id":"r1","geometry_type":"straight","length_m":140},"duration_sec":8.0,"target_speed_mps":8.0}'></textarea>
+      </div>
+    </div>
+    <div class="modal-ftr">
+      <button id="btnApplyScenario" class="primary">Apply &amp; Reset Simulation</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const state = {
+    scenarios: [],
+    replays: [],
+    latest: null,
+    history: [],
+    replayMode: false,
+    pollTimer: null,
+    lastCamStep: -1,
+  };
+
+  async function api(path, method = "GET", body = null) {
+    const opts = { method, headers: {} };
+    if (body !== null) {
+      opts.headers["Content-Type"] = "application/json";
+      opts.body = JSON.stringify(body);
+    }
+    const res = await fetch(path, opts);
+    if (!res.ok) {
+      const txt = await res.text();
+      throw new Error(`${res.status}: ${txt}`);
+    }
+    return await res.json();
+  }
+
+  function fmt(v, digits = 2, suffix = "") {
+    if (v === null || v === undefined || Number.isNaN(Number(v))) return "--";
+    return `${Number(v).toFixed(digits)}${suffix}`;
+  }
+
+  function resizeCanvas(canvas) {
+    const rect = canvas.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(100, Math.floor(rect.width * dpr));
+    const h = Math.max(80, Math.floor(rect.height * dpr));
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w;
+      canvas.height = h;
+    }
+    return { w, h, dpr };
+  }
+
+  function drawBEV(snap) {
+    const canvas = $("bevCanvas");
+    const { w, h } = resizeCanvas(canvas);
+    const ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#060b12";
+    ctx.fillRect(0, 0, w, h);
+
+    if (!snap || !snap.ego_true) return;
+    const ego = snap.ego_true;
+    // Ego frame: x forward (up on screen), y left (left on screen)
+    const xMin = -8.0, xMax = 52.0;
+    const yHalf = 16.0;
+    const toPx = (lx, ly) => [
+      w * 0.5 - (ly / yHalf) * (w * 0.46),
+      h - ((lx - xMin) / (xMax - xMin)) * h,
+    ];
+    const cosY = Math.cos(ego.yaw_rad);
+    const sinY = Math.sin(ego.yaw_rad);
+    const worldToLocal = (wx, wy) => {
+      const dx = wx - ego.x_m;
+      const dy = wy - ego.y_m;
+      return [cosY * dx + sinY * dy, -sinY * dx + cosY * dy];
+    };
+
+    // Metric grid
+    ctx.strokeStyle = "#132033";
+    ctx.lineWidth = 1;
+    for (let x = 0; x <= 50; x += 10) {
+      const [, py] = toPx(x, 0);
+      ctx.beginPath(); ctx.moveTo(0, py); ctx.lineTo(w, py); ctx.stroke();
+      ctx.fillStyle = "#4b6280";
+      ctx.font = "11px monospace";
+      ctx.fillText(`${x}m`, 6, py - 3);
+    }
+    for (let y = -12; y <= 12; y += 4) {
+      const [px] = toPx(0, y);
+      ctx.beginPath(); ctx.moveTo(px, 0); ctx.lineTo(px, h); ctx.stroke();
+    }
+
+    // Road corridor & centerline
+    const road = snap.road_preview || {};
+    if (road.centerline_xy && road.centerline_xy.length > 1) {
+      const drawPoly = (pts, stroke, width, dash = []) => {
+        ctx.save();
+        ctx.strokeStyle = stroke;
+        ctx.lineWidth = width;
+        ctx.setLineDash(dash);
+        ctx.beginPath();
+        pts.forEach(([wx, wy], i) => {
+          const [lx, ly] = worldToLocal(wx, wy);
+          const [px, py] = toPx(lx, ly);
+          if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+        });
+        ctx.stroke();
+        ctx.restore();
+      };
+      drawPoly(road.left_boundary_xy || [], "#475569", 2);
+      drawPoly(road.right_boundary_xy || [], "#475569", 2);
+      drawPoly(road.centerline_xy, "#64748b", 1.2, [6, 6]);
+    }
+
+    // Unknown regions
+    if ($("ovUnknown").checked && road.unknown_regions_xy) {
+      ctx.save();
+      ctx.fillStyle = "rgba(245, 158, 11, 0.20)";
+      ctx.strokeStyle = "#f59e0b";
+      ctx.lineWidth = 1.5;
+      road.unknown_regions_xy.forEach((poly) => {
+        ctx.beginPath();
+        poly.forEach(([wx, wy], i) => {
+          const [lx, ly] = worldToLocal(wx, wy);
+          const [px, py] = toPx(lx, ly);
+          if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+        });
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+      });
+      ctx.restore();
+    }
+
+    // Executed trail
+    if ($("ovTrail").checked && snap.ego_trail_xy && snap.ego_trail_xy.length > 1) {
+      ctx.save();
+      ctx.strokeStyle = "#38bdf8";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      snap.ego_trail_xy.forEach(([wx, wy], i) => {
+        const [lx, ly] = worldToLocal(wx, wy);
+        const [px, py] = toPx(lx, ly);
+        if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      });
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    // Candidate trajectories
+    const plan = snap.planning_summary || {};
+    if ($("ovCandidates").checked && plan.candidate_paths_xy) {
+      ctx.save();
+      ctx.strokeStyle = "rgba(100, 116, 139, 0.35)";
+      ctx.lineWidth = 1;
+      plan.candidate_paths_xy.forEach((pts) => {
+        ctx.beginPath();
+        pts.forEach(([wx, wy], i) => {
+          const [lx, ly] = worldToLocal(wx, wy);
+          const [px, py] = toPx(lx, ly);
+          if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+        });
+        ctx.stroke();
+      });
+      ctx.restore();
+    }
+
+    // Selected trajectory
+    if ($("ovSelected").checked && plan.selected_trajectory_xy && plan.selected_trajectory_xy.length > 1) {
+      ctx.save();
+      ctx.strokeStyle = plan.is_fallback ? "#f59e0b" : "#10b981";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      plan.selected_trajectory_xy.forEach(([wx, wy], i) => {
+        const [lx, ly] = worldToLocal(wx, wy);
+        const [px, py] = toPx(lx, ly);
+        if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      });
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    const drawBox = (wx, wy, wyaw, len, wid, stroke, fill, dash = []) => {
+      const hl = len * 0.5, hw = wid * 0.5;
+      const c = Math.cos(wyaw), s = Math.sin(wyaw);
+      const corners = [[hl,-hw],[hl,hw],[-hl,hw],[-hl,-hw]].map(([dx,dy]) =>
+        worldToLocal(wx + c * dx - s * dy, wy + s * dx + c * dy)
+      );
+      ctx.save();
+      ctx.fillStyle = fill;
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = 2;
+      ctx.setLineDash(dash);
+      ctx.beginPath();
+      corners.forEach(([lx, ly], i) => {
+        const [px, py] = toPx(lx, ly);
+        if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      });
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+    };
+
+    // Ground-truth actors (dashed cyan — visually distinct!)
+    if ($("ovGtActors").checked && snap.actors) {
+      snap.actors.forEach((a) => {
+        drawBox(a.x_m, a.y_m, a.yaw_rad, a.length_m, a.width_m, "#22d3ee", "rgba(34,211,238,0.14)", [4, 3]);
+      });
+    }
+
+    // AI Perceived actors (solid coral + uncertainty circle)
+    const perc = snap.perception_summary || {};
+    if ($("ovAiActors").checked && perc.observed_actors) {
+      perc.observed_actors.forEach((o) => {
+        drawBox(o.x_m, o.y_m, o.yaw_rad || 0, o.length_m || 4.2, o.width_m || 1.8, "#f43f5e", "rgba(244,63,94,0.22)");
+        if ($("ovUncertainty").checked && o.pos_uncertainty_m > 0.05) {
+          const [lx, ly] = worldToLocal(o.x_m, o.y_m);
+          const [px, py] = toPx(lx, ly);
+          const rPx = (o.pos_uncertainty_m / yHalf) * (w * 0.46);
+          ctx.save();
+          ctx.strokeStyle = "rgba(251, 113, 133, 0.75)";
+          ctx.lineWidth = 1.2;
+          ctx.beginPath();
+          ctx.arc(px, py, Math.max(4, rPx), 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.restore();
+        }
+      });
+    }
+
+    // Ego vehicle
+    const vp = snap.vehicle_parameters || { length_m: 4.5, width_m: 1.85 };
+    drawBox(ego.x_m, ego.y_m, ego.yaw_rad, vp.length_m, vp.width_m, "#38bdf8", "rgba(56,189,248,0.32)");
+  }
+
+  function drawEnv25D(snap) {
+    const canvas = $("envCanvas");
+    const { w, h } = resizeCanvas(canvas);
+    const ctx = canvas.getContext("2d");
+    const view = $("viewSelect").value;
+    $("envMeta").textContent = `View: ${view} · Render decoupled from physics`;
+
+    // Sky/floor backdrop
+    const grad = ctx.createLinearGradient(0, 0, 0, h);
+    grad.addColorStop(0, "#0b1422");
+    grad.addColorStop(0.35, "#0d1726");
+    grad.addColorStop(1, "#060a10");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, w, h);
+
+    if (!snap || !snap.ego_true) return;
+    const ego = snap.ego_true;
+    const cosY = Math.cos(ego.yaw_rad), sinY = Math.sin(ego.yaw_rad);
+    const worldToLocal = (wx, wy) => {
+      const dx = wx - ego.x_m, dy = wy - ego.y_m;
+      return [cosY * dx + sinY * dy, -sinY * dx + cosY * dy];
+    };
+
+    const project = (wx, wy, wz = 0) => {
+      if (view === "top_down_world") {
+        const scale = Math.min(w, h) / 70.0;
+        return [w * 0.35 + (wx - ego.x_m) * scale, h * 0.5 - (wy - ego.y_m) * scale, true];
+      }
+      const [lx, ly] = worldToLocal(wx, wy);
+      const camBack = view === "ego_hood" ? -1.5 : -11.5;
+      const camH = view === "ego_hood" ? 2.4 : 8.5;
+      const pitch = view === "ego_hood" ? 0.14 : 0.34;
+      const dx = lx - camBack;
+      const dy = ly;
+      const dz = wz - camH;
+      const cp = Math.cos(pitch), sp = Math.sin(pitch);
+      const depth = dx * cp - dz * sp;
+      const up = dx * sp + dz * cp;
+      if (depth < 0.8) return [0, 0, false];
+      const f = h * 0.85;
+      return [w * 0.5 - (dy / depth) * f, h * 0.52 - (up / depth) * f, true];
+    };
+
+    const road = snap.road_preview || {};
+    // Draw asphalt ribbon
+    if (road.left_boundary_xy && road.right_boundary_xy) {
+      const L = road.left_boundary_xy, R = road.right_boundary_xy;
+      for (let i = 0; i < Math.min(L.length, R.length) - 1; i++) {
+        const p1 = project(L[i][0], L[i][1], 0);
+        const p2 = project(R[i][0], R[i][1], 0);
+        const p3 = project(R[i+1][0], R[i+1][1], 0);
+        const p4 = project(L[i+1][0], L[i+1][1], 0);
+        if (!p1[2] || !p2[2] || !p3[2] || !p4[2]) continue;
+        ctx.fillStyle = "#1b2432";
+        ctx.beginPath();
+        ctx.moveTo(p1[0], p1[1]); ctx.lineTo(p2[0], p2[1]);
+        ctx.lineTo(p3[0], p3[1]); ctx.lineTo(p4[0], p4[1]);
+        ctx.closePath();
+        ctx.fill();
+      }
+      // Centerline markings
+      ctx.strokeStyle = "#cbd5e1";
+      ctx.lineWidth = 1.6;
+      const C = road.centerline_xy || [];
+      for (let i = 0; i < C.length - 1; i += 2) {
+        const a = project(C[i][0], C[i][1], 0.02);
+        const b = project(C[i+1][0], C[i+1][1], 0.02);
+        if (!a[2] || !b[2]) continue;
+        ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
+      }
+    }
+
+    // Selected trajectory ribbon in 2.5D
+    const plan = snap.planning_summary || {};
+    if ($("ovSelected").checked && plan.selected_trajectory_xy && plan.selected_trajectory_xy.length > 1) {
+      ctx.strokeStyle = plan.is_fallback ? "#f59e0b" : "#10b981";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      let started = false;
+      plan.selected_trajectory_xy.forEach(([wx, wy]) => {
+        const p = project(wx, wy, 0.08);
+        if (!p[2]) return;
+        if (!started) { ctx.moveTo(p[0], p[1]); started = true; } else ctx.lineTo(p[0], p[1]);
+      });
+      ctx.stroke();
+    }
+
+    const drawBox3D = (wx, wy, yaw, len, wid, hgt, sideColor, topColor, stroke) => {
+      const hl = len * 0.5, hw = wid * 0.5;
+      const c = Math.cos(yaw), s = Math.sin(yaw);
+      const basePts = [[hl,-hw],[hl,hw],[-hl,hw],[-hl,-hw]].map(([dx,dy]) => [
+        wx + c * dx - s * dy, wy + s * dx + c * dy
+      ]);
+      const bot = basePts.map(([x,y]) => project(x, y, 0));
+      const top = basePts.map(([x,y]) => project(x, y, hgt));
+      if (!bot.every(p => p[2]) || !top.every(p => p[2])) return;
+      ctx.fillStyle = sideColor;
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = 1.2;
+      for (let i = 0; i < 4; i++) {
+        const j = (i + 1) % 4;
+        ctx.beginPath();
+        ctx.moveTo(bot[i][0], bot[i][1]); ctx.lineTo(bot[j][0], bot[j][1]);
+        ctx.lineTo(top[j][0], top[j][1]); ctx.lineTo(top[i][0], top[i][1]);
+        ctx.closePath();
+        ctx.fill(); ctx.stroke();
+      }
+      ctx.fillStyle = topColor;
+      ctx.beginPath();
+      top.forEach((p, i) => { if (i === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]); });
+      ctx.closePath();
+      ctx.fill(); ctx.stroke();
+    };
+
+    // Painter-sort actors far-to-near
+    const drawables = [];
+    (snap.actors || []).forEach((a) => {
+      const [lx] = worldToLocal(a.x_m, a.y_m);
+      drawables.push({
+        dist: lx,
+        fn: () => drawBox3D(
+          a.x_m, a.y_m, a.yaw_rad, a.length_m, a.width_m, a.height_m || 1.5,
+          a.canonical_class === "pedestrian" ? "#b45309" : a.canonical_class === "barrier" ? "#9a3412" : "#334155",
+          a.canonical_class === "pedestrian" ? "#f59e0b" : a.canonical_class === "barrier" ? "#ea580c" : "#64748b",
+          "#22d3ee"
+        )
+      });
+    });
+    const vp = snap.vehicle_parameters || { length_m: 4.5, width_m: 1.85 };
+    drawables.push({
+      dist: 0,
+      fn: () => drawBox3D(ego.x_m, ego.y_m, ego.yaw_rad, vp.length_m, vp.width_m, 1.48, "#0369a1", "#38bdf8", "#e0f2fe")
+    });
+    drawables.sort((a, b) => b.dist - a.dist);
+    drawables.forEach(d => d.fn());
+  }
+
+  function drawSparklines() {
+    const drawPair = (canvasId, seriesA, colorA, seriesB, colorB, minV, maxV) => {
+      const c = $(canvasId);
+      const { w, h } = resizeCanvas(c);
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#080d14";
+      ctx.fillRect(0, 0, w, h);
+      const plot = (arr, color) => {
+        if (arr.length < 2) return;
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        arr.forEach((v, i) => {
+          const x = (i / Math.max(1, arr.length - 1)) * w;
+          const norm = (v - minV) / Math.max(1e-6, maxV - minV);
+          const y = h - Math.max(0.05, Math.min(0.95, norm)) * h;
+          if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        });
+        ctx.stroke();
+      };
+      plot(seriesA, colorA);
+      plot(seriesB, colorB);
+    };
+    const recent = state.history.slice(-120);
+    drawPair(
+      "sparkSpeed",
+      recent.map(r => r.speed), "#10b981",
+      recent.map(r => r.targetSpeed), "#22d3ee",
+      0, 18
+    );
+    drawPair(
+      "sparkCte",
+      recent.map(r => Math.abs(r.cte) * 10), "#f59e0b",
+      recent.map(r => r.planLat), "#a78bfa",
+      0, 60
+    );
+  }
+
+  function updateUI(snap) {
+    state.latest = snap;
+    const ego = snap.ego_true || {};
+    const plan = snap.planning_summary || {};
+    const ctrl = snap.control_summary || {};
+    const perc = snap.perception_summary || {};
+
+    // Header pills
+    const streamKind = snap.stream_kind || "live_simulation";
+    const skPill = $("streamKindPill");
+    if (streamKind === "recorded_simulation_replay") {
+      skPill.textContent = "RECORDED REPLAY (READ-ONLY · NO CONTROL)";
+      skPill.className = "pill replay";
+    } else if (streamKind === "passive_real_world_replay") {
+      skPill.textContent = "PASSIVE REAL-WORLD REPLAY (NO CONTROL)";
+      skPill.className = "pill warn";
+    } else {
+      skPill.textContent = "LIVE SIMULATION";
+      skPill.className = "pill live";
+    }
+    $("modePill").textContent = (snap.simulation_mode || "sim_oracle").toUpperCase();
+    const outPill = $("outcomePill");
+    outPill.textContent = (snap.outcome || "running").toUpperCase();
+    outPill.className =
+      snap.outcome === "collision" ? "pill danger" :
+      snap.outcome === "simulator_paused" || snap.outcome === "no_valid_plan_termination" ? "pill warn" :
+      "pill live";
+
+    $("clockPill").textContent = `t = ${fmt(snap.sim_time_sec, 2, " s")} · step ${snap.step_index ?? 0} · RTF ${fmt(snap.real_time_factor, 2, "x")}`;
+    $("policyPill").textContent = snap.execution_policy || "deterministic_sim_time";
+
+    // Telemetry metrics (strictly from live snapshot)
+    $("mSpeed").textContent = `${fmt(ego.speed_mps, 2)} / ${fmt(ctrl.target_speed_mps, 2)} m/s`;
+    $("mActuator").textContent = `${fmt(ego.accel_mps2, 2)} m/s² · ${fmt((ego.steering_angle_rad || 0) * 57.2958, 1)}°`;
+    $("mTrack").textContent = `${fmt(ctrl.cross_track_error_m, 3)} m · ${fmt(ctrl.heading_error_rad, 3)} rad`;
+    const ps = plan.planner_state || "INIT";
+    const mPlan = $("mPlanState");
+    mPlan.textContent = ps + (ctrl.is_fallback_control ? " [FB]" : "");
+    mPlan.className = "v " + (ps === "PLANNING_VALID" ? "ok" : ps === "FALLBACK_STOP" ? "warn" : "bad");
+    $("mBehavior").textContent = `${plan.behavior_state || "--"} · ${ctrl.controller_name || "--"}`;
+    const cl = snap.min_clearance_m;
+    const mCl = $("mClearance");
+    mCl.textContent = cl !== null && cl !== undefined ? `${fmt(cl, 2)} m` : "clear";
+    mCl.className = "v " + (cl !== null && cl < 0.5 ? "bad" : cl !== null && cl < 2.0 ? "warn" : "ok");
+    $("mLatency").textContent = `${fmt(plan.compute_latency_ms, 1)} / ${fmt(ctrl.compute_latency_ms, 2)} ms`;
+    $("mAge").textContent = `${fmt(perc.observation_age_sec, 2)} / ${fmt(ctrl.plan_age_sec, 2)} s`;
+    const mSaf = $("mSafety");
+    mSaf.textContent = `DL:${snap.deadline_misses ?? 0} · Coll:${snap.collision_count ?? 0}`;
+    mSaf.className = "v " + ((snap.collision_count || 0) > 0 ? "bad" : (snap.deadline_misses || 0) > 0 ? "warn" : "ok");
+
+    // Push sparkline sample
+    if (state.history.length === 0 || state.history[state.history.length - 1].step !== snap.step_index) {
+      state.history.push({
+        step: snap.step_index,
+        speed: Number(ego.speed_mps || 0),
+        targetSpeed: Number(ctrl.target_speed_mps || 0),
+        cte: Number(ctrl.cross_track_error_m || 0),
+        planLat: Number(plan.compute_latency_ms || 0),
+      });
+      if (state.history.length > 300) state.history.shift();
+    }
+
+    // Camera & neural images (refresh only when step/cursor changed, explicitly keyed by step!)
+    const imgStep = snap.replay_cursor !== undefined && snap.replay_cursor !== null ? snap.replay_cursor : (snap.step_index || 0);
+    const stepKey = `${snap.stream_kind}:${snap.simulation_run_id}:${imgStep}:${$("ovNeural").checked ? 1 : 0}`;
+    if (stepKey !== state.lastCamStep) {
+      state.lastCamStep = stepKey;
+      $("frontCameraImg").src = `/api/camera.png?step=${encodeURIComponent(imgStep)}&t=${encodeURIComponent(stepKey)}`;
+      $("neuralOverlayImg").src = `/api/neural_overlay.png?step=${encodeURIComponent(imgStep)}&t=${encodeURIComponent(stepKey)}`;
+    }
+    $("camMeta").textContent = `640x480 · ${snap.lighting_preset || "daylight"} · t=${fmt(snap.sim_time_sec, 2, "s")}`;
+    $("camStatusNote").textContent = `Camera sensor t=${fmt(snap.timestamps?.sensor_t_sec, 2, "s")} · Actors visible: ${perc.visible_actor_count ?? (snap.actors || []).length}`;
+    $("neuralMeta").textContent = `Mode: ${(snap.simulation_mode || "sim_oracle").toUpperCase()}`;
+    if (snap.simulation_mode === "sim_neural_camera" && perc.neural_metrics) {
+      const nm = perc.neural_metrics;
+      $("neuralStatusNote").textContent =
+        `Frozen Phase 01-03 Neural Stack · Road IoU: ${fmt(nm.road_iou, 3)} · Lane IoU: ${fmt(nm.lane_iou, 3)} · Movable IoU: ${fmt(nm.movable_iou, 3)} · Det P/R: ${fmt(nm.det_precision, 2)}/${fmt(nm.det_recall, 2)} · ${fmt(nm.latency_ms, 1)} ms`;
+    } else if (snap.simulation_mode === "sim_neural_camera") {
+      $("neuralStatusNote").textContent = "Frozen Phase 01-03 Neural Stack active — awaiting camera frame inference...";
+    } else {
+      $("neuralStatusNote").textContent = `Neural camera inactive in ${(snap.simulation_mode || "").toUpperCase()} — showing isolated sensor observation overlay.`;
+    }
+
+    // Timeline slider & event log
+    const totalFrames = snap.total_recorded_frames || Math.max(1, (snap.step_index || 0) + 1);
+    const curFrame = snap.replay_cursor !== undefined && snap.replay_cursor !== null ? snap.replay_cursor : (snap.step_index || 0);
+    $("timelineSlider").max = Math.max(0, totalFrames - 1);
+    $("timelineSlider").value = Math.min(totalFrames - 1, curFrame);
+    $("sliderLabel").textContent = `${curFrame} / ${totalFrames - 1}`;
+
+    const events = snap.recent_events || [];
+    $("timelineMeta").textContent = `${events.length} logged event(s)`;
+    const logEl = $("eventLog");
+    logEl.replaceChildren();
+    events.slice(-60).reverse().forEach((ev) => {
+      const sev = ev.severity === "error" ? "sev-error" : ev.severity === "warn" ? "sev-warn" : "sev-info";
+      const row = document.createElement("div");
+      row.className = `event-row ${sev}`;
+      const sTime = document.createElement("span");
+      sTime.textContent = fmt(ev.sim_time_sec, 2, "s");
+      const sSrc = document.createElement("span");
+      sSrc.textContent = String(ev.source || "sim");
+      const sMsg = document.createElement("span");
+      sMsg.textContent = String(ev.message || ev.event_type || "");
+      row.append(sTime, sSrc, sMsg);
+      logEl.appendChild(row);
+    });
+
+    drawBEV(snap);
+    drawEnv25D(snap);
+    drawSparklines();
+  }
+
+  async function refreshState() {
+    try {
+      const snap = await api("/api/state");
+      updateUI(snap);
+    } catch (err) {
+      $("camStatusNote").textContent = `Connection issue: ${err.message}`;
+    }
+  }
+
+  async function init() {
+    const meta = await api("/api/catalog");
+    state.scenarios = meta.scenarios || [];
+    const scSel = $("scenarioSelect");
+    scSel.innerHTML = "";
+    const groups = {};
+    state.scenarios.forEach((s) => {
+      (groups[s.suite] = groups[s.suite] || []).push(s);
+    });
+    Object.entries(groups).forEach(([suite, list]) => {
+      const og = document.createElement("optgroup");
+      og.label = suite.toUpperCase();
+      list.forEach((s) => {
+        const opt = document.createElement("option");
+        opt.value = s.scenario_id;
+        opt.textContent = `${s.scenario_id} (${s.category})`;
+        og.appendChild(opt);
+      });
+      scSel.appendChild(og);
+    });
+
+    const repSel = $("replaySelect");
+    (meta.replays || []).forEach((r) => {
+      const opt = document.createElement("option");
+      opt.value = r;
+      opt.textContent = r;
+      repSel.appendChild(opt);
+    });
+
+    // Wire buttons
+    const resetWithSelection = async () => {
+      state.history = [];
+      state.replayMode = false;
+      $("replaySelect").value = "";
+      await api("/api/control", "POST", {
+        action: "load_scenario",
+        scenario_id: $("scenarioSelect").value,
+        simulation_mode: $("modeSelect").value,
+        lateral_controller: $("latCtrlSelect").value,
+        longitudinal_controller: $("lonCtrlSelect").value,
+      });
+      await refreshState();
+    };
+
+    $("scenarioSelect").addEventListener("change", resetWithSelection);
+    $("modeSelect").addEventListener("change", resetWithSelection);
+    $("latCtrlSelect").addEventListener("change", resetWithSelection);
+    $("lonCtrlSelect").addEventListener("change", resetWithSelection);
+
+    $("btnStart").addEventListener("click", async () => { await api("/api/control", "POST", { action: "start" }); await refreshState(); });
+    $("btnPause").addEventListener("click", async () => { await api("/api/control", "POST", { action: "pause" }); await refreshState(); });
+    $("btnResume").addEventListener("click", async () => { await api("/api/control", "POST", { action: "resume" }); await refreshState(); });
+    $("btnStep").addEventListener("click", async () => { await api("/api/control", "POST", { action: "single_step" }); await refreshState(); });
+    $("btnReset").addEventListener("click", async () => { state.history = []; await api("/api/control", "POST", { action: "reset" }); await refreshState(); });
+    $("speedSelect").addEventListener("change", async () => {
+      await api("/api/control", "POST", { action: "set_speed", speed_multiplier: Number($("speedSelect").value) });
+    });
+    $("viewSelect").addEventListener("change", () => { if (state.latest) drawEnv25D(state.latest); });
+    ["ovGtActors","ovAiActors","ovUncertainty","ovCandidates","ovSelected","ovUnknown","ovTrail","ovNeural"].forEach((id) => {
+      $(id).addEventListener("change", () => { if (state.latest) updateUI(state.latest); });
+    });
+
+    $("btnInjectFault").addEventListener("click", async () => {
+      await api("/api/fault", "POST", { fault_type: $("faultSelect").value, duration_sec: 2.0 });
+      await refreshState();
+    });
+
+    $("btnSaveReplay").addEventListener("click", async () => {
+      const res = await api("/api/replay/save", "POST", {});
+      const opt = document.createElement("option");
+      opt.value = res.filename;
+      opt.textContent = res.filename;
+      $("replaySelect").appendChild(opt);
+      alert(`Saved versioned replay: ${res.filename}`);
+    });
+
+    $("replaySelect").addEventListener("change", async () => {
+      const fn = $("replaySelect").value;
+      if (!fn) {
+        await resetWithSelection();
+      } else {
+        state.history = [];
+        state.replayMode = true;
+        await api("/api/replay/load", "POST", { filename: fn });
+        await refreshState();
+      }
+    });
+
+    $("timelineSlider").addEventListener("input", async () => {
+      await api("/api/replay/seek", "POST", { step_index: Number($("timelineSlider").value) });
+      await refreshState();
+    });
+    $("btnReplayBack").addEventListener("click", async () => {
+      await api("/api/replay/seek", "POST", { delta: -1 });
+      await refreshState();
+    });
+    $("btnReplayFwd").addEventListener("click", async () => {
+      await api("/api/replay/seek", "POST", { delta: 1 });
+      await refreshState();
+    });
+
+    // Scenario editor modal
+    $("btnEditScenario").addEventListener("click", () => {
+      const cur = state.scenarios.find(s => s.scenario_id === $("scenarioSelect").value);
+      if (cur) {
+        $("edTargetSpeed").value = cur.target_speed_mps;
+        $("edDuration").value = cur.duration_sec;
+        $("edD0").value = cur.ego_d0_m;
+        $("edV0").value = cur.ego_v0_mps;
+        $("edSeed").value = state.latest?.seed ?? 42;
+        $("edLighting").value = cur.lighting_preset || "daylight";
+      }
+      $("edCustomJson").value = "";
+      $("editorModal").classList.add("open");
+    });
+    $("btnCloseModal").addEventListener("click", () => $("editorModal").classList.remove("open"));
+    $("btnApplyScenario").addEventListener("click", async () => {
+      const rawJson = $("edCustomJson").value.trim();
+      const payload = rawJson
+        ? { action: "load_custom_json", manifest_json: JSON.parse(rawJson), seed: Number($("edSeed").value) }
+        : {
+            action: "override_scenario",
+            target_speed_mps: Number($("edTargetSpeed").value),
+            duration_sec: Number($("edDuration").value),
+            ego_d0_m: Number($("edD0").value),
+            ego_v0_mps: Number($("edV0").value),
+            seed: Number($("edSeed").value),
+            lighting_preset: $("edLighting").value,
+          };
+      state.history = [];
+      await api("/api/control", "POST", payload);
+      $("editorModal").classList.remove("open");
+      await refreshState();
+    });
+
+    await refreshState();
+    state.pollTimer = setInterval(refreshState, 160);
+  }
+
+  window.addEventListener("DOMContentLoaded", init);
+})();
+</script>
+</body>
+</html>

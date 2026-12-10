@@ -1,0 +1,144 @@
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-sans/700.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+@import "@fontsource/jetbrains-mono/600.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --studio-obsidian: #070b10;
+  --studio-graphite: #0d131c;
+  --studio-navy: #131c28;
+  --studio-panel: #111925;
+  --studio-elevated: #182334;
+  --studio-hairline: #223044;
+  --studio-border: #2a3b52;
+  --arctic: #f1f5f9;
+  --arctic-muted: #94a3b8;
+  --aurora: #14b8a6;
+  --aurora-bright: #2dd4bf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--studio-obsidian);
+  color: var(--arctic);
+  font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  font-feature-settings: "tnum" on, "cv02" on;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Precision instrument scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #090e15;
+}
+::-webkit-scrollbar-thumb {
+  background: #243347;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334a66;
+}
+
+/* Scientific panel framing */
+.studio-panel {
+  background-color: #101722;
+  border: 1px solid #223044;
+  border-radius: 4px;
+}
+
+.studio-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #1e2b3d;
+  background-color: #131c28;
+}
+
+.studio-label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.studio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.375rem 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 3px;
+  border: 1px solid #2a3b52;
+  background-color: #151f2e;
+  color: #e2e8f0;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+  cursor: pointer;
+}
+.studio-btn:hover:not(:disabled) {
+  background-color: #1c2a3e;
+  border-color: #3a5270;
+}
+.studio-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.studio-btn-primary {
+  background-color: #0f766e;
+  border-color: #14b8a6;
+  color: #f8fafc;
+}
+.studio-btn-primary:hover:not(:disabled) {
+  background-color: #115e59;
+  border-color: #2dd4bf;
+}
+.studio-btn-danger {
+  background-color: #3b121c;
+  border-color: #9f1239;
+  color: #fecdd3;
+}
+.studio-btn-danger:hover:not(:disabled) {
+  background-color: #4c1523;
+  border-color: #e11d48;
+}
+
+.studio-select,
+.studio-input {
+  background-color: #0b1119;
+  border: 1px solid #26364c;
+  border-radius: 3px;
+  color: #f1f5f9;
+  font-size: 0.75rem;
+  padding: 0.35rem 0.55rem;
+}
+.studio-select:focus,
+.studio-input:focus {
+  outline: none;
+  border-color: #14b8a6;
+}

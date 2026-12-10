@@ -1,0 +1,105 @@
+# AURA Drive — Phase 05 Closed-Loop Simulation Configuration (SIMULATION ONLY — EXPERIMENTAL RESEARCH)
+# NOTE: Frozen Phase 04 planner config (`configs/phase04_planning.yaml`) remains completely untouched.
+# All vehicle & controller parameters below are SYNTHETIC SIMULATOR PARAMETERS, NOT physical vehicle settings.
+
+schema_version: "5.0.0"
+config_version: "phase05-sim-v1.0"
+phase: "phase05"
+seed: 42
+research_provenance: "SIMULATION_ONLY_EXPERIMENTAL_RESEARCH"
+phase04_frozen_config_path: "configs/phase04_planning.yaml"
+phase04_frozen_config_sha256: "d83eefd04403529db0361cf14c6fa5a61048b1421da3498bbf17426ef5a9d2d4"
+
+clock:
+  physics_dt_sec: 0.02          # 50 Hz fixed physics timestep
+  sensor_hz: 10.0               # 10 Hz virtual sensor & camera update
+  planner_hz: 5.0               # 5 Hz planning update (matches Phase 04 dt=0.20s)
+  controller_hz: 50.0           # 50 Hz lateral/longitudinal control update
+  render_hz: 30.0               # 30 Hz UI/preview rendering (independent of physics)
+  default_execution_policy: "deterministic_sim_time"
+  modeled_sensor_delay_sec: 0.0
+  modeled_planner_delay_sec: 0.0
+  modeled_controller_delay_sec: 0.0
+
+vehicle_parameters_synthetic:
+  is_synthetic_simulator_parameter: true
+  length_m: 4.50
+  width_m: 1.85
+  wheelbase_m: 2.70
+  front_overhang_m: 0.90
+  rear_overhang_m: 0.90
+  max_steer_rad: 0.55
+  max_steer_rate_rad_s: 0.80
+  max_accel_mps2: 3.0
+  max_decel_mps2: 6.0
+  max_speed_mps: 25.0
+  steering_tau_sec: 0.08
+  accel_tau_sec: 0.10
+  steering_delay_sec: 0.0
+  accel_delay_sec: 0.0
+
+controllers:
+  # Primary controllers selected strictly from development-suite comparison (never held-out!)
+  primary_lateral: "stanley"
+  primary_longitudinal: "pid"
+  pure_pursuit:
+    lookahead_min_m: 4.0
+    lookahead_gain_s: 0.55
+    lookahead_max_m: 18.0
+  stanley:
+    k_cte: 1.8
+    k_soft_mps: 1.5
+    k_heading: 1.0
+    k_yaw_damp: 0.15
+  simple_reference_lateral:
+    k_y: 0.35
+    k_yaw: 1.1
+  proportional_longitudinal:
+    kp: 1.1
+  pid_longitudinal:
+    kp: 1.25
+    ki: 0.25
+    kd: 0.12
+    integrator_min: -3.0
+    integrator_max: 3.0
+    stop_hold_speed_mps: 0.15
+    stop_hold_decel_mps2: -2.0
+
+planner_controller_integration:
+  max_plan_age_sec: 0.60
+  bounded_plan_retention_sec: 0.60
+  fallback_brake_decel_mps2: -4.0
+  emergency_brake_decel_mps2: -5.5
+  allow_physical_continuation_on_no_plan: true
+  reject_real_world_replay: true
+  reject_unsealed_synthetic_bev: true
+
+virtual_camera:
+  camera_id: "phase05_synthetic_front_cam"
+  width_px: 640
+  height_px: 480
+  fx_px: 520.0
+  fy_px: 520.0
+  cx_px: 320.0
+  cy_px: 240.0
+  mount_x_m: 1.20
+  mount_y_m: 0.0
+  mount_z_m: 1.50
+  pitch_rad: 0.04
+  roll_rad: 0.0
+  yaw_rad: 0.0
+  max_render_range_m: 75.0
+  lighting_preset: "daylight"
+
+# Pre-defined quantitative acceptance thresholds (FROZEN before held-out evaluation!)
+acceptance_thresholds:
+  nominal_max_cross_track_rmse_m: 0.35
+  nominal_max_abs_cross_track_m: 0.90
+  nominal_max_heading_rmse_rad: 0.10
+  nominal_max_speed_rmse_mps: 0.85
+  nominal_min_progress_ratio: 0.85
+  nominal_max_collisions: 0
+  nominal_max_lane_boundary_violations: 0
+  nominal_max_unknown_space_violations: 0
+  controller_deadline_ms: 5.0
+  planner_deadline_phase04_frozen_ms: 40.0

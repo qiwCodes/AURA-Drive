@@ -1,0 +1,144 @@
+# AURA Drive — Phase 02 Pinned Model Registry Configuration
+schema_version: "2.0"
+phase: "phase02"
+download_budget_bytes: 2147483648  # 2.0 GiB hard combined cap (models + data)
+checkpoint_root: "checkpoints/phase02"
+
+phase01_baseline:
+  id: "phase01_seg_mobilenet_v3_large_unet"
+  task: "semantic_segmentation"
+  checkpoint_path: "checkpoints/phase01/full_mobilenet_v3_large_unet/best.pt"
+  expected_sha256: "b3f3aa45a38063a01b77d1a6dff90c6eabc793c3b65ed7fb41aa20a47621016f"
+  size_bytes: 56545207
+  input_hw: [384, 512]
+  parameters: 4680149
+  code_license: "Project-local (MIT-compatible)"
+  backbone_license: "BSD-3-Clause (torchvision IMAGENET1K_V1)"
+  dataset_license: "MIT (commaai/comma10k)"
+  frozen: true
+
+detectors:
+  rf_detr_nano:
+    id: "rf_detr_nano"
+    provider: "huggingface"
+    repo_id: "roboflow/rf-detr-nano"
+    revision: "9f201577d9415f0378084748d27e68586e6b3600"
+    local_dir: "checkpoints/phase02/rf-detr-nano"
+    architecture: "RfDetrForObjectDetection"
+    backbone: "DINOv2 Windowed ViT (Apache-2.0)"
+    code_license: "Apache-2.0 (transformers / roboflow/rf-detr)"
+    weights_license: "Apache-2.0"
+    dataset_trained: "COCO 2017 (CC-BY-4.0)"
+    weights_format: "safetensors"
+    trust_remote_code: false
+    files:
+      - path: "config.json"
+        expected_size: 5771
+      - path: "preprocessor_config.json"
+        expected_size: 442
+      - path: "model.safetensors"
+        expected_size: 121926336
+        expected_sha256: "497b1dbcc8f9d115b806fb82d140d7e22e5b5c3fba45abefef39dd4f99c1f737"
+    notes: "Candidate primary detector; native HF transformers 5.26.0 safetensors (no pickle)."
+
+  rt_detr_v2_r18:
+    id: "rt_detr_v2_r18"
+    provider: "huggingface"
+    repo_id: "PekingU/rtdetr_v2_r18vd"
+    revision: "5650961749fa93567c0d46fc7f43ea4f9e914107"
+    local_dir: "checkpoints/phase02/rtdetr-v2-r18vd"
+    architecture: "RTDetrV2ForObjectDetection"
+    backbone: "ResNet-18-vd (Apache-2.0)"
+    code_license: "Apache-2.0 (transformers / lyuwenyu/RT-DETR)"
+    weights_license: "Apache-2.0"
+    dataset_trained: "COCO 2017 (CC-BY-4.0)"
+    weights_format: "safetensors"
+    trust_remote_code: false
+    files:
+      - path: "config.json"
+        expected_size: 5437
+      - path: "preprocessor_config.json"
+        expected_size: 444
+      - path: "model.safetensors"
+        expected_size: 80904640
+        expected_sha256: "d18309d0d7ea57048138885c4c6ecfcb1e24506fc6153b94ad484f8ab62c7115"
+    notes: "Candidate primary detector (RT-DETRv2-R18); native HF safetensors, 640x640."
+
+  rt_detr_r18:
+    id: "rt_detr_r18"
+    provider: "huggingface"
+    repo_id: "PekingU/rtdetr_r18vd"
+    revision: "ac77a11ff0170a41b771c03264987f8ce2b0d753"
+    local_dir: "checkpoints/phase02/rtdetr-r18vd"
+    architecture: "RTDetrForObjectDetection"
+    backbone: "ResNet-18-vd (Apache-2.0)"
+    code_license: "Apache-2.0 (transformers / lyuwenyu/RT-DETR)"
+    weights_license: "Apache-2.0"
+    dataset_trained: "COCO 2017 (CC-BY-4.0)"
+    weights_format: "safetensors"
+    trust_remote_code: false
+    files:
+      - path: "config.json"
+        expected_size: 5267
+      - path: "preprocessor_config.json"
+        expected_size: 841
+      - path: "model.safetensors"
+        expected_size: 80904152
+        expected_sha256: "fe87a5a30f5daf298d10794c7682a63b6107986f97d6a770ba948d89e4340093"
+    notes: "Canonical RT-DETR-R18 baseline for head-to-head comparison."
+
+  ssdlite320_mobilenet_v3:
+    id: "ssdlite320_mobilenet_v3"
+    provider: "torchvision"
+    weights_enum: "SSDLite320_MobileNet_V3_Large_Weights.COCO_V1"
+    local_dir: "checkpoints/phase02/ssdlite320-mobilenetv3"
+    architecture: "SSDLite320_MobileNet_V3_Large"
+    backbone: "MobileNetV3-Large (BSD-3-Clause)"
+    code_license: "BSD-3-Clause (torchvision)"
+    weights_license: "BSD-3-Clause (torchvision official)"
+    dataset_trained: "COCO 2017 (CC-BY-4.0)"
+    weights_format: "torchvision_official_state_dict"
+    trust_remote_code: false
+    notes: "Lightweight fallback detector; low VRAM, zero extra dependencies."
+
+depth_models:
+  depth_anything_v2_small:
+    id: "depth_anything_v2_small"
+    provider: "huggingface"
+    repo_id: "depth-anything/Depth-Anything-V2-Small-hf"
+    revision: "5426e4f0f36572d16453bbda7a8389317b1bef99"
+    local_dir: "checkpoints/phase02/depth-anything-v2-small-hf"
+    architecture: "DepthAnythingForDepthEstimation"
+    backbone: "DINOv2 ViT-Small (Apache-2.0)"
+    code_license: "Apache-2.0 (transformers / DepthAnything/Depth-Anything-V2)"
+    weights_license: "Apache-2.0 (Small variant only; Base/Large/Giant are CC-BY-NC-4.0)"
+    dataset_trained: "Synthetic labeled + pseudo-labeled real datasets (see Depth Anything V2 paper)"
+    weights_format: "safetensors"
+    trust_remote_code: false
+    depth_semantics: "relative_inverse_depth_higher_is_closer"
+    files:
+      - path: "config.json"
+        expected_size: 950
+      - path: "preprocessor_config.json"
+        expected_size: 775
+      - path: "model.safetensors"
+        expected_size: 99173660
+        expected_sha256: "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70"
+    notes: "Primary relative monocular depth model. Output is affine-invariant relative inverse depth (larger = closer); NEVER metric meters."
+
+trackers:
+  bytetrack:
+    id: "bytetrack"
+    implementation: "Clean-room pure NumPy/SciPy implementation in src/tracking/bytetrack.py"
+    reference: "https://github.com/ifzhang/ByteTrack"
+    algorithm_license: "MIT"
+    dependencies: ["numpy", "scipy"]
+    notes: "Two-stage IoU + Kalman association (high-score then low-score recovery), class-aware gating, no legacy yolox/cython_bbox."
+
+  kalman_iou_fallback:
+    id: "kalman_iou_fallback"
+    implementation: "Clean-room single-stage Kalman + Hungarian IoU tracker in src/tracking/sort_tracker.py"
+    reference: "Standard Kalman filter + Hungarian linear_sum_assignment (avoiding GPL-3.0 abewley/sort code)"
+    algorithm_license: "Project-local MIT-compatible clean-room implementation"
+    dependencies: ["numpy", "scipy"]
+    notes: "Lightweight single-stage fallback; explicitly avoids copying GPL-3.0 abewley/sort source."

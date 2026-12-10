@@ -1,0 +1,18 @@
+schema_version: 7.1.0
+provenance: SIMULATION_ONLY_EXPERIMENTAL_RESEARCH
+reference: 609c2120a156b2515475fbeac4f243f7c4d3ebe6
+executed_occupancy:
+  max_age_sec: 0.45
+  interval_alignment: prior_observation_at_interval_start
+publication_deadline_ms: 40
+inspection:
+  scenario_id: p5_dev_01_straight_offset_recovery
+  seeds: [42, 101, 202, 303, 404]
+  trials_per_process: 5
+  warmup_steps: 20
+  measured_steps: 250
+  block_steps: 25
+  profiles: [direct, lightweight, full_research]
+  estimator: median_paired_trial_degradation_per_round_then_median_across_rounds
+  target_max_degradation_pct: 5
+  uncertainty: exact_median_sign_interval_at_93_75_pct_using_five_round_extremes

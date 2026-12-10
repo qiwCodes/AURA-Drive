@@ -1,0 +1,92 @@
+# AURA Drive — Phase 02 Evaluation Data & Continuous Video Provenance Plan
+schema_version: "2.0"
+phase: "phase02"
+data_root: "data/raw/phase02"
+download_budget_bytes: 2147483648  # 2.0 GiB combined hard cap with models
+
+continuous_videos:
+  comma2k19_day_highway:
+    dataset_name: "comma2k19"
+    source_url: "https://github.com/commaai/comma2k19"
+    license: "MIT"
+    revision: "4c7f1a6e1957745beadc1def0e7225f559b09a2a"
+    clip_id: "b0c9d2329ad1606b|2018-08-02--08-34-47/40"
+    dongle_id: "b0c9d2329ad1606b"
+    route_id: "b0c9d2329ad1606b_2018-08-02--08-34-47"
+    condition: "daylight_highway"
+    role: "primary_continuous_60s_temporal_and_demo"
+    annotation_availability: "none (frame_times GPS/pose timestamps available; no detection/track GT)"
+    privacy_note: "Publicly released MIT dashcam research segment; offline research use only; do not attempt face/license-plate identification."
+    files:
+      video_hevc: "https://raw.githubusercontent.com/commaai/comma2k19/4c7f1a6e1957745beadc1def0e7225f559b09a2a/Example_1/b0c9d2329ad1606b%7C2018-08-02--08-34-47/40/video.hevc"
+      frame_times: "https://raw.githubusercontent.com/commaai/comma2k19/4c7f1a6e1957745beadc1def0e7225f559b09a2a/Example_1/b0c9d2329ad1606b%7C2018-08-02--08-34-47/40/global_pose/frame_times"
+
+  comma2k19_dawn_highway:
+    dataset_name: "comma2k19"
+    source_url: "https://huggingface.co/datasets/commaai/comma2k19"
+    license: "MIT"
+    revision: "4bff77c7254c654c28d4c2726186b4e825adccee"
+    clip_id: "b0c9d2329ad1606b|2018-07-27--06-03-57/10"
+    dongle_id: "b0c9d2329ad1606b"
+    route_id: "b0c9d2329ad1606b_2018-07-27--06-03-57"
+    condition: "early_morning_low_sun"
+    role: "secondary_adverse_condition_60s_clip"
+    annotation_availability: "none (continuous chronological 20 Hz HEVC video)"
+    privacy_note: "Publicly released MIT dashcam research segment; offline research use only."
+    expected_sha256: "5f3ad3c056dda7fc480e4344ac2199c0320af0cfce52637cbc8885cc004f0e33"
+    hf_filename: "compression_challenge/b0c9d2329ad1606b|2018-07-27--06-03-57/10/video.hevc"
+
+detection_eval:
+  coco_val2017_road_subset:
+    dataset_name: "COCO 2017 val (road-relevant stratified subset)"
+    source_url: "https://huggingface.co/datasets/merve/coco"
+    image_mirror_url: "https://images.cocodataset.org/val2017"
+    license: "CC-BY-4.0 (annotations & Flickr image metadata; offline research eval)"
+    revision: "9e50abcdc136"
+    dev_count: 60
+    eval_count: 180
+    seed: 42
+    target_coco_categories:
+      - "car"
+      - "truck"
+      - "bus"
+      - "motorcycle"
+      - "bicycle"
+      - "person"
+      - "traffic light"
+      - "stop sign"
+    role: "independent_object_detection_benchmark_dev_and_final_eval"
+
+tracking_eval:
+  kitti_tracking_subset:
+    dataset_name: "KITTI Object Tracking Benchmark (via trackbench/kitti_tracking)"
+    source_url: "https://huggingface.co/datasets/trackbench/kitti_tracking"
+    license: "CC-BY-NC-SA-3.0 (Non-commercial academic/research use only)"
+    revision: "771bcacef7a3"
+    dev_sequence: "0014"      # 106 frames @ 10 Hz, 20 tracks (vehicles + pedestrians), 79.1 MiB
+    eval_sequence: "0000"     # 154 frames @ 10 Hz, 21 tracks (vehicles + pedestrians + cyclists), 126.3 MiB
+    role: "independent_driving_tracking_and_driving_detection_gt"
+    notes: "Karlsruhe Germany driving sequences; 100% camera/vehicle/geographically independent of comma10k/comma2k19."
+
+depth_eval:
+  kitti_eigen_depth_subset:
+    dataset_name: "KITTI Eigen Test Split (via dangth2004/KITTI-Depth-Estimation)"
+    source_url: "https://huggingface.co/datasets/dangth2004/KITTI-Depth-Estimation"
+    license: "CC-BY-NC-SA-3.0 (Non-commercial academic/research use only)"
+    revision: "a35b64295a39"
+    dev_count: 20
+    eval_count: 60
+    seed: 42
+    role: "independent_outdoor_driving_lidar_relative_depth_order_eval"
+    notes: "Disjoint drive sequences split into dev (20) and final_eval (60) with sparse Velodyne LiDAR GT PNGs (uint16 / 256.0 m)."
+
+traffic_light_eval:
+  lisa_traffic_lights_subset:
+    dataset_name: "LISA Traffic Light Dataset (via dronefreak/LISA-Traffic-Lights)"
+    source_url: "https://huggingface.co/datasets/dronefreak/LISA-Traffic-Lights"
+    license: "CC-BY-NC-SA-4.0 (Non-commercial academic/research use only)"
+    revision: "b028faa02152"
+    dev_count: 30
+    eval_count: 70
+    seed: 42
+    role: "independent_traffic_light_localization_and_state_feasibility_eval"

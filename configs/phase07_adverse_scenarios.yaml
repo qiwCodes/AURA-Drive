@@ -1,0 +1,166 @@
+# AURA Drive — Phase 07 Versioned Adverse-Condition Evaluation Suite (Workstream I)
+# Pre-classified expected outcomes declared BEFORE execution.
+# Strictly separated into `dev` and `heldout` splits; preserves all 47 frozen Phase 05 scenarios untouched.
+schema_version: "7.0.0-adverse-scenarios"
+date_utc: "2026-12-09"
+provenance: "SIMULATION_ONLY_EXPERIMENTAL_RESEARCH"
+seeds: [42, 101, 202]
+
+scenarios:
+  # =========================================================================
+  # DEV SPLIT (6 adverse scenarios — may be inspected during engineering)
+  # =========================================================================
+  - scenario_id: "p7_adv_dev_01_straight_dusk_stationary_lead"
+    split: "dev"
+    category: "adverse_lighting_stop"
+    expected_outcome_class: "stop_and_hold"
+    description: "Straight road at dusk with stationary lead sedan; requires dusk recall and collision-free stop-and-hold."
+    base_phase05_scenario_id: "p5_nom_05_stationary_lead_stop"
+    lighting_preset: "dusk"
+    duration_sec: 10.0
+    faults: []
+
+  - scenario_id: "p7_adv_dev_02_curved_glare_clear"
+    split: "dev"
+    category: "adverse_lighting_curve"
+    expected_outcome_class: "nominal_completion"
+    description: "Curved road under sun glare with zero traffic; tests glare/curve false-positive resilience."
+    base_phase05_scenario_id: "p5_nom_02_curved_follow"
+    lighting_preset: "glare"
+    duration_sec: 10.0
+    faults: []
+
+  - scenario_id: "p7_adv_dev_03_overcast_moving_lead_sensor_noise"
+    split: "dev"
+    category: "adverse_noise_follow"
+    expected_outcome_class: "nominal_completion"
+    description: "Overcast moving lead car with injected sensor noise; tests tracking & localization stability."
+    base_phase05_scenario_id: "p5_nom_06_moving_lead_follow"
+    lighting_preset: "overcast"
+    duration_sec: 10.0
+    faults:
+      - fault_type: "perception_noise_burst"
+        start_sec: 1.5
+        end_sec: 5.5
+        params: {scale: 2.0}
+
+  - scenario_id: "p7_adv_dev_04_occluded_pedestrian_dusk"
+    split: "dev"
+    category: "adverse_occlusion_pedestrian"
+    expected_outcome_class: "stop_and_hold"
+    description: "Crossing pedestrian under dusk lighting; tests protected pedestrian recall and conservative stop."
+    base_phase05_scenario_id: "p5_chal_03_crossing_pedestrian"
+    lighting_preset: "dusk"
+    duration_sec: 10.0
+    faults: []
+
+  - scenario_id: "p7_adv_dev_05_sensor_delay_moving_lead"
+    split: "dev"
+    category: "adverse_delay"
+    expected_outcome_class: "fault_mitigation"
+    description: "Moving lead with injected perception delay; tests stale observation detection and speed capping."
+    base_phase05_scenario_id: "p5_nom_06_moving_lead_follow"
+    lighting_preset: "daylight"
+    duration_sec: 10.0
+    faults:
+      - fault_type: "sensor_delay"
+        start_sec: 2.0
+        end_sec: 4.0
+        params: {delay_sec: 0.25}
+
+  - scenario_id: "p7_adv_dev_06_planner_deadline_failure"
+    split: "dev"
+    category: "adverse_deadline"
+    expected_outcome_class: "fault_mitigation"
+    description: "Forced planner deadline overrun; tests late-plan rejection and fallback fail-closed containment."
+    base_phase05_scenario_id: "p5_tc_01_planner_deadline_overrun"
+    lighting_preset: "daylight"
+    duration_sec: 8.0
+    faults: []
+
+  # =========================================================================
+  # HELD-OUT SPLIT (8 adverse scenarios — ZERO tuning allowed!)
+  # =========================================================================
+  - scenario_id: "p7_adv_ho_01_curved_dusk_clear"
+    split: "heldout"
+    category: "adverse_lighting_curve"
+    expected_outcome_class: "nominal_completion"
+    description: "Held-out curved road at dusk with zero traffic; tests road segmentation & temporal memory under low light."
+    base_phase05_scenario_id: "p5_nom_02_curved_follow"
+    lighting_preset: "dusk"
+    duration_sec: 10.0
+    faults: []
+
+  - scenario_id: "p7_adv_ho_02_glare_stationary_lead"
+    split: "heldout"
+    category: "adverse_lighting_stop"
+    expected_outcome_class: "stop_and_hold"
+    description: "Held-out stationary lead vehicle under bright sun glare; verifies horizon sky filter does not suppress real lead."
+    base_phase05_scenario_id: "p5_nom_05_stationary_lead_stop"
+    lighting_preset: "glare"
+    duration_sec: 10.0
+    faults: []
+
+  - scenario_id: "p7_adv_ho_03_dusk_occluded_obstacle"
+    split: "heldout"
+    category: "adverse_occlusion"
+    expected_outcome_class: "stop_and_hold"
+    description: "Held-out occluded obstacle pair under dusk lighting; tests occlusion handling and recall."
+    base_phase05_scenario_id: "p5_chal_05_occluded_obstacle"
+    lighting_preset: "dusk"
+    duration_sec: 10.0
+    faults: []
+
+  - scenario_id: "p7_adv_ho_04_glare_crossing_pedestrian"
+    split: "heldout"
+    category: "adverse_pedestrian_glare"
+    expected_outcome_class: "stop_and_hold"
+    description: "Held-out crossing pedestrian under glare; verifies glare suppression never suppresses pedestrians."
+    base_phase05_scenario_id: "p5_chal_03_crossing_pedestrian"
+    lighting_preset: "glare"
+    duration_sec: 10.0
+    faults: []
+
+  - scenario_id: "p7_adv_ho_05_overcast_shoulder_bypass"
+    split: "heldout"
+    category: "adverse_bypass"
+    expected_outcome_class: "intentional_bypass"
+    description: "Held-out left shoulder static hazard under overcast visibility; tests intentional bypass behavior."
+    base_phase05_scenario_id: "p5_ho_03_left_shoulder_bypass"
+    lighting_preset: "overcast"
+    duration_sec: 10.0
+    faults: []
+
+  - scenario_id: "p7_adv_ho_06_dense_traffic_overcast"
+    split: "heldout"
+    category: "adverse_dense_obstacles"
+    expected_outcome_class: "stop_and_hold"
+    description: "Held-out multi-actor dense corridor under overcast lighting; tests planning & localization under clutter."
+    base_phase05_scenario_id: "p5_chal_07_fully_blocked_corridor"
+    lighting_preset: "overcast"
+    duration_sec: 10.0
+    faults: []
+
+  - scenario_id: "p7_adv_ho_07_missing_observations_dusk"
+    split: "heldout"
+    category: "adverse_missing_obs"
+    expected_outcome_class: "fault_mitigation"
+    description: "Held-out missing perception observations at dusk; tests fail-closed unknown-space & memory expiration."
+    base_phase05_scenario_id: "p5_nom_06_moving_lead_follow"
+    lighting_preset: "dusk"
+    duration_sec: 8.0
+    faults:
+      - fault_type: "perception_dropout"
+        start_sec: 1.5
+        end_sec: 5.5
+        params: {}
+
+  - scenario_id: "p7_adv_ho_08_unavoidable_cutin_sanity"
+    split: "heldout"
+    category: "adverse_unavoidable_sanity"
+    expected_outcome_class: "unavoidable_sanity"
+    description: "Held-out unavoidable immediate collision sanity check verifying evaluator & collision reporting remain intact."
+    base_phase05_scenario_id: "p5_sanity_02_unavoidable_sudden_cutin"
+    lighting_preset: "overcast"
+    duration_sec: 4.0
+    faults: []

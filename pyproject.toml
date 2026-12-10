@@ -1,0 +1,57 @@
+[project]
+name = "aura-drive"
+version = "0.1.0"
+description = "AURA Drive: Educational & research camera-based autonomous driving prototype (simulation-only)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "albumentations>=2.0,<3.0",
+    "fastapi>=0.115,<1.0",
+    "httpx>=0.27,<1.0",
+    "huggingface-hub>=2.4,<3.0",
+    "matplotlib>=3.9,<3.11",
+    "numpy>=2.0,<3.0",
+    "onnx>=1.17,<1.20",
+    "onnxruntime-gpu==1.26.0",
+    "onnxscript>=0.2,<0.6",
+    "opencv-python-headless>=4.10,<5.0",
+    "pillow>=11.0,<13.0",
+    "psutil>=6.0,<8.0",
+    "pyarrow>=18.0,<25.0",
+    "pyyaml>=6.0,<7.0",
+    "safetensors>=0.8,<1.0",
+    "tensorrt-cu12-bindings==10.7.0.post1",
+    "tensorrt-cu12-libs==10.7.0.post1",
+    "torch>=2.6,<2.8",
+    "torchvision>=0.21,<0.23",
+    "tqdm>=4.66,<5.0",
+    "transformers>=5.8,<6.0",
+    "urllib3>=2.2,<3.0",
+    "uvicorn[standard]>=0.32,<1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<10.0",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+torchvision = { index = "pytorch-cu126" }
+tensorrt-cu12-bindings = { index = "nvidia" }
+tensorrt-cu12-libs = { index = "nvidia" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[[tool.uv.index]]
+name = "nvidia"
+url = "https://pypi.nvidia.com"
+explicit = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"

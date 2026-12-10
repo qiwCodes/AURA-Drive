@@ -1,0 +1,69 @@
+# AURA Drive — Phase 01 Reproducible Semantic Segmentation Training Configuration
+# Hardware Target: NVIDIA GeForce RTX 2060 6 GB VRAM (peak training VRAM <= 4.0 GiB)
+
+experiment:
+  name: phase01_comma10k_seg
+  seed: 42
+  data_root: data/raw/comma10k
+  splits_dir: data/processed/splits
+  checkpoints_dir: checkpoints/phase01
+  experiments_dir: experiments/phase01
+  assets_dir: reports/assets/phase01
+
+model:
+  # Selected after Stage 3 pilot comparison (mobilenet_v3_large_unet vs efficientnet_b0_unet)
+  primary_arch: mobilenet_v3_large_unet
+  candidate_archs:
+    - mobilenet_v3_large_unet
+    - efficientnet_b0_unet
+  num_classes: 5
+  ignore_index: 255
+  pretrained: true
+
+data:
+  # Selected after Stage 3 Pilot C ablation (384x512 native 4:3 beat 256x448 with ~1.5 GiB reserved VRAM)
+  image_hw: [384, 512]
+  batch_size: 8
+  grad_accum_steps: 2          # Effective batch size = 16
+  num_workers: 6
+  pin_memory: true
+
+loss:
+  type: weighted_ce_dice
+  weight_method: sqrt_inv_freq  # Derived strictly from training split pixel counts
+  max_class_weight: 8.0
+  ce_weight: 0.5
+  dice_weight: 0.5
+
+optimizer:
+  type: adamw
+  lr: 3.0e-4
+  weight_decay: 1.0e-4
+  grad_clip_norm: 1.0
+
+scheduler:
+  type: cosine
+  min_lr: 1.0e-5
+
+training:
+  amp_fp16: true
+  # Phase 01 reporting target ceiling checked against run_summary.json peak VRAM metrics
+  target_max_vram_gib: 4.0
+  stages:
+    smoke:
+      max_train_samples: 16
+      max_val_samples: 8
+      epochs: 2
+    overfit:
+      max_train_samples: 32
+      max_val_samples: 32
+      epochs: 25
+      disable_augmentation: true
+    pilot:
+      max_train_samples: 800
+      max_val_samples: 200
+      epochs: 5
+    full:
+      epochs: 12
+      early_stopping_patience: 6
+      min_delta_miou: 0.001

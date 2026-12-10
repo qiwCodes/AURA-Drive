@@ -1,0 +1,468 @@
+{
+  "schema_version": "7.1.0-localization-evaluation",
+  "metric_depth": false,
+  "matched_support": [
+    [
+      216,
+      1
+    ],
+    [
+      217,
+      1
+    ],
+    [
+      218,
+      1
+    ],
+    [
+      219,
+      1
+    ],
+    [
+      220,
+      1
+    ],
+    [
+      221,
+      1
+    ],
+    [
+      222,
+      1
+    ],
+    [
+      223,
+      1
+    ],
+    [
+      224,
+      1
+    ],
+    [
+      225,
+      1
+    ],
+    [
+      226,
+      1
+    ],
+    [
+      227,
+      1
+    ],
+    [
+      228,
+      1
+    ],
+    [
+      229,
+      1
+    ],
+    [
+      230,
+      1
+    ],
+    [
+      231,
+      1
+    ],
+    [
+      232,
+      1
+    ],
+    [
+      233,
+      1
+    ],
+    [
+      234,
+      1
+    ],
+    [
+      235,
+      1
+    ],
+    [
+      236,
+      1
+    ],
+    [
+      237,
+      1
+    ],
+    [
+      238,
+      1
+    ],
+    [
+      239,
+      1
+    ],
+    [
+      240,
+      1
+    ],
+    [
+      241,
+      1
+    ],
+    [
+      242,
+      1
+    ],
+    [
+      243,
+      1
+    ],
+    [
+      244,
+      1
+    ],
+    [
+      245,
+      1
+    ],
+    [
+      246,
+      1
+    ],
+    [
+      247,
+      1
+    ],
+    [
+      248,
+      1
+    ],
+    [
+      249,
+      1
+    ],
+    [
+      250,
+      1
+    ],
+    [
+      251,
+      1
+    ],
+    [
+      252,
+      1
+    ],
+    [
+      253,
+      1
+    ],
+    [
+      254,
+      1
+    ],
+    [
+      255,
+      1
+    ],
+    [
+      256,
+      1
+    ],
+    [
+      257,
+      1
+    ],
+    [
+      258,
+      1
+    ],
+    [
+      259,
+      1
+    ],
+    [
+      260,
+      1
+    ]
+  ],
+  "historical_nearest_xy_error_m": 5.5847,
+  "historical_v7_visible_resolved": [
+    271,
+    45
+  ],
+  "methods": {
+    "baseline_robust_lower": {
+      "visible_instances": 271,
+      "matched_instances": 45,
+      "resolved_instances": 45,
+      "unmatched_annotations": 226,
+      "coverage": 0.16605166051660517,
+      "common_resolved_support_size": 45,
+      "per_class": {
+        "car": {
+          "visible": 179,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        },
+        "person": {
+          "visible": 46,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        },
+        "truck": {
+          "visible": 46,
+          "resolved": 45,
+          "matched": 45,
+          "coverage": 0.9782608695652174
+        }
+      },
+      "distance_bins": {
+        "15–30 m": {
+          "visible": 176,
+          "resolved": 45,
+          "matched": 45,
+          "coverage": 0.2556818181818182
+        },
+        "30–50 m": {
+          "visible": 95,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        }
+      },
+      "longitudinal_bias_m": -5.374423271422928,
+      "lateral_bias_m": 0.640054564975631,
+      "longitudinal_mae_m": 5.374423271422928,
+      "lateral_mae_m": 0.640054564975631,
+      "longitudinal_rmse_m": 5.392734480829759,
+      "lateral_rmse_m": 0.6537861008361806,
+      "mean_euclidean_error_m": 5.413456194367559,
+      "median_error_m": 5.5289747566540015,
+      "p90_error_m": 5.778472476754275,
+      "p95_error_m": 5.836781674550248,
+      "uncertainty_1sigma_coverage": 0.0,
+      "uncertainty_95pct_coverage": 0.0,
+      "uncertainty_sample_count": 45
+    },
+    "exact_bottom_contact": {
+      "visible_instances": 271,
+      "matched_instances": 45,
+      "resolved_instances": 45,
+      "unmatched_annotations": 226,
+      "coverage": 0.16605166051660517,
+      "common_resolved_support_size": 45,
+      "per_class": {
+        "car": {
+          "visible": 179,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        },
+        "person": {
+          "visible": 46,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        },
+        "truck": {
+          "visible": 46,
+          "resolved": 45,
+          "matched": 45,
+          "coverage": 0.9782608695652174
+        }
+      },
+      "distance_bins": {
+        "15–30 m": {
+          "visible": 176,
+          "resolved": 45,
+          "matched": 45,
+          "coverage": 0.2556818181818182
+        },
+        "30–50 m": {
+          "visible": 95,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        }
+      },
+      "longitudinal_bias_m": -5.790016252517306,
+      "lateral_bias_m": 0.7039304656210883,
+      "longitudinal_mae_m": 5.790016252517306,
+      "lateral_mae_m": 0.7039304656210883,
+      "longitudinal_rmse_m": 5.802461191285075,
+      "lateral_rmse_m": 0.7155052807638347,
+      "mean_euclidean_error_m": 5.833609805537019,
+      "median_error_m": 5.907293684620057,
+      "p90_error_m": 6.18239241278766,
+      "p95_error_m": 6.27809283276028,
+      "uncertainty_1sigma_coverage": 0.0,
+      "uncertainty_95pct_coverage": 0.0,
+      "uncertainty_sample_count": 45
+    },
+    "rear_face_center_compensated": {
+      "visible_instances": 271,
+      "matched_instances": 45,
+      "resolved_instances": 45,
+      "unmatched_annotations": 226,
+      "coverage": 0.16605166051660517,
+      "common_resolved_support_size": 45,
+      "per_class": {
+        "car": {
+          "visible": 179,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        },
+        "person": {
+          "visible": 46,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        },
+        "truck": {
+          "visible": 46,
+          "resolved": 45,
+          "matched": 45,
+          "coverage": 0.9782608695652174
+        }
+      },
+      "distance_bins": {
+        "15–30 m": {
+          "visible": 176,
+          "resolved": 45,
+          "matched": 45,
+          "coverage": 0.2556818181818182
+        },
+        "30–50 m": {
+          "visible": 95,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        }
+      },
+      "longitudinal_bias_m": -1.8395858731179677,
+      "lateral_bias_m": 0.08079160669988203,
+      "longitudinal_mae_m": 1.8395858731179677,
+      "lateral_mae_m": 0.08782741974658578,
+      "longitudinal_rmse_m": 1.8793288613819223,
+      "lateral_rmse_m": 0.16636444612170326,
+      "mean_euclidean_error_m": 1.8463046184554075,
+      "median_error_m": 1.9229347042565577,
+      "p90_error_m": 2.223716490594824,
+      "p95_error_m": 2.28164148790157,
+      "uncertainty_1sigma_coverage": 0.1111111111111111,
+      "uncertainty_95pct_coverage": 0.9555555555555556,
+      "uncertainty_sample_count": 45
+    },
+    "rear_face_center_compensated_temporal": {
+      "visible_instances": 271,
+      "matched_instances": 45,
+      "resolved_instances": 45,
+      "unmatched_annotations": 226,
+      "coverage": 0.16605166051660517,
+      "common_resolved_support_size": 45,
+      "per_class": {
+        "car": {
+          "visible": 179,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        },
+        "person": {
+          "visible": 46,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        },
+        "truck": {
+          "visible": 46,
+          "resolved": 45,
+          "matched": 45,
+          "coverage": 0.9782608695652174
+        }
+      },
+      "distance_bins": {
+        "15–30 m": {
+          "visible": 176,
+          "resolved": 45,
+          "matched": 45,
+          "coverage": 0.2556818181818182
+        },
+        "30–50 m": {
+          "visible": 95,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        }
+      },
+      "longitudinal_bias_m": -1.7949873869828739,
+      "lateral_bias_m": 0.09011857437191202,
+      "longitudinal_mae_m": 1.7949873869828739,
+      "lateral_mae_m": 0.10218617156264702,
+      "longitudinal_rmse_m": 1.837821338396208,
+      "lateral_rmse_m": 0.13010402372952223,
+      "mean_euclidean_error_m": 1.7997111518338043,
+      "median_error_m": 1.9225471275154784,
+      "p90_error_m": 2.0718874672109173,
+      "p95_error_m": 2.117825674707985,
+      "uncertainty_1sigma_coverage": 0.2222222222222222,
+      "uncertainty_95pct_coverage": 1.0,
+      "uncertainty_sample_count": 45
+    },
+    "seg_contact_center_compensated": {
+      "visible_instances": 271,
+      "matched_instances": 45,
+      "resolved_instances": 45,
+      "unmatched_annotations": 226,
+      "coverage": 0.16605166051660517,
+      "common_resolved_support_size": 45,
+      "per_class": {
+        "car": {
+          "visible": 179,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        },
+        "person": {
+          "visible": 46,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        },
+        "truck": {
+          "visible": 46,
+          "resolved": 45,
+          "matched": 45,
+          "coverage": 0.9782608695652174
+        }
+      },
+      "distance_bins": {
+        "15–30 m": {
+          "visible": 176,
+          "resolved": 45,
+          "matched": 45,
+          "coverage": 0.2556818181818182
+        },
+        "30–50 m": {
+          "visible": 95,
+          "resolved": 0,
+          "matched": 0,
+          "coverage": 0.0
+        }
+      },
+      "longitudinal_bias_m": -1.619948485285169,
+      "lateral_bias_m": 0.7845511999960949,
+      "longitudinal_mae_m": 1.629111867410586,
+      "lateral_mae_m": 0.7845511999960949,
+      "longitudinal_rmse_m": 1.6776545352494383,
+      "lateral_rmse_m": 0.8036746135332902,
+      "mean_euclidean_error_m": 1.8097827354324911,
+      "median_error_m": 1.9093141462941208,
+      "p90_error_m": 2.106784487894969,
+      "p95_error_m": 2.2376951093089974,
+      "uncertainty_1sigma_coverage": 0.022222222222222223,
+      "uncertainty_95pct_coverage": 0.044444444444444446,
+      "uncertainty_sample_count": 45
+    }
+  }
+}

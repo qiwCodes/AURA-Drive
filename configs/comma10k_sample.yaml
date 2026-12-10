@@ -1,0 +1,130 @@
+# Canonical comma10k Phase 00 representative sample specification
+# Reference: https://github.com/commaai/comma10k (MIT License)
+
+dataset:
+  name: comma10k
+  repository: https://github.com/commaai/comma10k
+  branch: master
+  commit: "6c205fe4c43cc53b2b1befafb1060d0606555027"
+  license: MIT
+  raw_base_url: "https://raw.githubusercontent.com/commaai/comma10k/6c205fe4c43cc53b2b1befafb1060d0606555027"
+
+expected_dimensions:
+  imgs:
+    height: 874
+    width: 1164
+    channels: 3
+  imgs2:
+    height: 1208
+    width: 1928
+    channels: 3
+  imgsd:
+    height: 1208
+    width: 1928
+    channels: 3
+
+# Exact RGB palette defined by comma10k README and viewer.py
+# Note: class 5 (#00ccff) is valid only for driver-facing interior masks (masksd/)
+classes:
+  - id: 0
+    name: road
+    hex: "#402020"
+    rgb: [64, 32, 32]
+    scope: all
+    description: "Drivable road surface (all parts)"
+  - id: 1
+    name: lane_markings
+    hex: "#ff0000"
+    rgb: [255, 0, 0]
+    scope: all
+    description: "Lane markings (excludes crosswalks and turn arrows)"
+  - id: 2
+    name: undrivable
+    hex: "#808060"
+    rgb: [128, 128, 96]
+    scope: all
+    description: "Undrivable background, sky, curbs, vegetation, buildings"
+  - id: 3
+    name: movable
+    hex: "#00ff66"
+    rgb: [0, 255, 102]
+    scope: all
+    description: "Vehicles, pedestrians, cyclists, animals"
+  - id: 4
+    name: my_car
+    hex: "#cc00ff"
+    rgb: [204, 0, 255]
+    scope: all
+    description: "Ego vehicle hood, interior mounts, wires (no reflections)"
+  - id: 5
+    name: movable_in_my_car
+    hex: "#00ccff"
+    rgb: [0, 204, 255]
+    scope: masksd_only
+    description: "Occupants inside ego vehicle (driver camera masksd/ only)"
+
+# Representative Phase 00 sample (10 road-facing imgs/masks across distinct routes,
+# pinned to immutable commit 6c205fe4c43cc53b2b1befafb1060d0606555027 with SHA-256 digests)
+samples:
+  subset_dir: data/samples/comma10k
+  pairs:
+    - split_dir: imgs
+      mask_dir: masks
+      filename: "0000_0085e9e41513078a_2018-08-19--13-26-08_11_864.png"
+      image_sha256: "375b19fe9e0d8eeb1b3948990d98d8408d433e1afaaf14bd6ce5c06a3d89f006"
+      mask_sha256: "0270fbed37f69bbb10ece92695f1982faef535f09fedf5ff4742ec3d7993d307"
+      note: "Index 0000 baseline road scene"
+    - split_dir: imgs
+      mask_dir: masks
+      filename: "0100_b5e785c1fc446ed0_2018-11-08--05-40-49_17_800.png"
+      image_sha256: "18b2a845a0b1f2f6a378a54d10851749597945c7ad0b363d24e98797517fdd86"
+      mask_sha256: "f7e7a433e23a651d26e7114556568875c7cda7caa08cfec741f3aa087653135a"
+      note: "Early morning/dark lighting sample"
+    - split_dir: imgs
+      mask_dir: masks
+      filename: "1200_6f4fcec3eb235c0f_2018-06-03--21-31-30_14_961.png"
+      image_sha256: "1061d3a9986a027ff481bde84da3168c2d10a5dcaffee8fecf2e2a8202be22b6"
+      mask_sha256: "a1aba1a02b805444e40ce5d347188e4ae4029e9365bbdeb0f3e313e1576ee514"
+      note: "Evening/night lighting sample"
+    - split_dir: imgs
+      mask_dir: masks
+      filename: "2500_a61a3fdda26c5345_2018-06-08--18-27-34_83_1076.png"
+      image_sha256: "3143e8be4faca6b098c5480a14b2010accfadae33620dd157e8a4875c4fe88d8"
+      mask_sha256: "67382eece12d6aead4310b1aff909d66b102c88dbd1c53d30652a399cdbebce2"
+      note: "Late afternoon sample"
+    - split_dir: imgs
+      mask_dir: masks
+      filename: "4000_6b884bbde494c0a5_2018-07-21--11-57-54_15_191.png"
+      image_sha256: "9b6e9c0594f543a29f07937425943a835510ccb506a53c2fd2e13ef07e31a30a"
+      mask_sha256: "ad25e59d06922a97204e361979137a46af74d9e21f0a124bb8294a7339b1eb41"
+      note: "Midday highway/urban sample"
+    - split_dir: imgs
+      mask_dir: masks
+      filename: "6000_3dad3b1439b2aa5c_2018-06-27--00-51-04_6_724.png"
+      image_sha256: "7171aa2649601e0f9e5bb1469381178708156743d9d7163e33e9416a75718ecd"
+      mask_sha256: "a9ed58f48f38f72b2849b2cc4353d6bbb672771a3905eeb04885d1c7df238b00"
+      note: "Post-5000 ScaleAI era sample"
+    - split_dir: imgs
+      mask_dir: masks
+      filename: "h000_167b789d175db729_2019-07-25--03-14-01_16_714.png"
+      image_sha256: "aa50c022626a9784dc425e0ed11db4b44e647e90b6f683f00bbcf4b34e84d196"
+      mask_sha256: "893b6b92f371f54d06f749ff7012f4e1fa47231cb3530ad1ce5364550cb4138c"
+      note: "Non-numeric h-prefix filename sample"
+    - split_dir: imgs
+      mask_dir: masks
+      filename: "h001_32b45d24b2a13c9d_2019-05-24--14-35-43_20_1022.png"
+      image_sha256: "11ef718372273ea932d9859232df6680a0393e0e68c6d282495f2f1424912195"
+      mask_sha256: "c02ec174efca53474662d952e8c403f802df9aac100958b5d382c399582c5142"
+      note: "Second h-prefix filename sample"
+    - split_dir: imgs
+      mask_dir: masks
+      filename: "1012_aee00e7a217cbe97_2018-06-12--19-47-02_4_929.png"
+      image_sha256: "7665d880af117e621dd7a2bbc58840fce6c9762cd69bf16111583d1ff8ee32db"
+      mask_sha256: "8420fd7f34a0ae65f54ce35d56a34aedbb04d95b3d3266f8c9bf9306909c61aa"
+      note: "Official 9.png validation-pattern sample A"
+    - split_dir: imgs
+      mask_dir: masks
+      filename: "1016_24d8e3bdd70fc55d_2018-06-20--16-52-46_14_389.png"
+      image_sha256: "8f2e6d9ead61df158cbbfc153e90c1e256461d7eb9965b206d32cf83958f5a0d"
+      mask_sha256: "24dc991d4b20a42a4f174ffad4254189ed2b3dccf50e4e09062e421dc7b4661c"
+      note: "Official 9.png validation-pattern sample B"

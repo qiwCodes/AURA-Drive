@@ -1,0 +1,5532 @@
+{
+  "schema_version": "7.1.0-semantic-evaluation",
+  "profiles": {
+    "D0_accelerated_baseline": {
+      "p5_nom_01_straight_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 3,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 3
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 3
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 3,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 3
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 3
+        }
+      },
+      "p5_nom_02_curved_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 143,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 143,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 137,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 137,
+              "truck": 6
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 143
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 143,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 143,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 137,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 137,
+              "truck": 6
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 143
+        }
+      },
+      "p5_nom_06_moving_lead_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 41,
+          "class_agnostic": {
+            "tp": 41,
+            "fp": 21,
+            "fn": 0,
+            "precision": 0.6612903225806451,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 11,
+            "fp": 51,
+            "fn": 30,
+            "precision": 0.1774193548387097,
+            "recall": 0.2682926829268293
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 11,
+              "fp": 2,
+              "fn": 30,
+              "precision": 0.8461538461538461,
+              "recall": 0.2682926829268293
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 41
+            },
+            "background": {
+              "traffic_light": 4,
+              "car": 13,
+              "bus": 4
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 24,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "30–50 m": {
+                "visible": 17,
+                "matched": 11,
+                "recall": 0.6470588235294118
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 41,
+                "matched": 11,
+                "recall": 0.2682926829268293
+              }
+            }
+          },
+          "matched_annotations": 11,
+          "unmatched_annotations": 30,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 41,
+          "class_agnostic": {
+            "tp": 41,
+            "fp": 21,
+            "fn": 0,
+            "precision": 0.6612903225806451,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 11,
+            "fp": 51,
+            "fn": 30,
+            "precision": 0.1774193548387097,
+            "recall": 0.2682926829268293
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 11,
+              "fp": 2,
+              "fn": 30,
+              "precision": 0.8461538461538461,
+              "recall": 0.2682926829268293
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 41
+            },
+            "background": {
+              "traffic_light": 4,
+              "car": 13,
+              "bus": 4
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 24,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "30–50 m": {
+                "visible": 17,
+                "matched": 11,
+                "recall": 0.6470588235294118
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 41,
+                "matched": 11,
+                "recall": 0.2682926829268293
+              }
+            }
+          },
+          "matched_annotations": 11,
+          "unmatched_annotations": 30,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_05_stationary_lead_stop__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 9,
+            "fn": 0,
+            "precision": 0.8363636363636363,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 8,
+            "fp": 47,
+            "fn": 38,
+            "precision": 0.14545454545454545,
+            "recall": 0.17391304347826086
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 38,
+              "precision": 1.0,
+              "recall": 0.17391304347826086
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "car": 8,
+              "bus": 1
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 8,
+                "recall": 0.6153846153846154
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 8,
+                "recall": 0.17391304347826086
+              }
+            }
+          },
+          "matched_annotations": 8,
+          "unmatched_annotations": 38,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 9,
+            "fn": 0,
+            "precision": 0.8363636363636363,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 8,
+            "fp": 47,
+            "fn": 38,
+            "precision": 0.14545454545454545,
+            "recall": 0.17391304347826086
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 38,
+              "precision": 1.0,
+              "recall": 0.17391304347826086
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "car": 8,
+              "bus": 1
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 8,
+                "recall": 0.6153846153846154
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 8,
+                "recall": 0.17391304347826086
+              }
+            }
+          },
+          "matched_annotations": 8,
+          "unmatched_annotations": 38,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_chal_03_crossing_pedestrian__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 38,
+            "fp": 2,
+            "fn": 8,
+            "precision": 0.95,
+            "recall": 0.8260869565217391
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 40,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "person": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 39,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "person": {
+              "traffic_light": 38,
+              "background": 8
+            },
+            "background": {
+              "car": 1,
+              "traffic_light": 1
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 40,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 38,
+            "fp": 2,
+            "fn": 8,
+            "precision": 0.95,
+            "recall": 0.8260869565217391
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 40,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "person": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 39,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "person": {
+              "traffic_light": 38,
+              "background": 8
+            },
+            "background": {
+              "car": 1,
+              "traffic_light": 1
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 40,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_chal_05_occluded_obstacle__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 92,
+          "class_agnostic": {
+            "tp": 92,
+            "fp": 80,
+            "fn": 0,
+            "precision": 0.5348837209302325,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 87,
+            "fp": 85,
+            "fn": 5,
+            "precision": 0.5058139534883721,
+            "recall": 0.9456521739130435
+          },
+          "per_class": {
+            "car": {
+              "tp": 41,
+              "fp": 31,
+              "fn": 5,
+              "precision": 0.5694444444444444,
+              "recall": 0.8913043478260869
+            },
+            "truck": {
+              "tp": 46,
+              "fp": 54,
+              "fn": 0,
+              "precision": 0.46,
+              "recall": 1.0
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "truck": {
+              "truck": 46
+            },
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "truck": 8,
+              "car": 72
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 46,
+                "matched": 41,
+                "recall": 0.8913043478260869
+              },
+              "15–30 m": {
+                "visible": 46,
+                "matched": 46,
+                "recall": 1.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 92,
+                "matched": 87,
+                "recall": 0.9456521739130435
+              }
+            }
+          },
+          "matched_annotations": 87,
+          "unmatched_annotations": 5,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 92,
+          "class_agnostic": {
+            "tp": 92,
+            "fp": 80,
+            "fn": 0,
+            "precision": 0.5348837209302325,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 87,
+            "fp": 85,
+            "fn": 5,
+            "precision": 0.5058139534883721,
+            "recall": 0.9456521739130435
+          },
+          "per_class": {
+            "car": {
+              "tp": 41,
+              "fp": 31,
+              "fn": 5,
+              "precision": 0.5694444444444444,
+              "recall": 0.8913043478260869
+            },
+            "truck": {
+              "tp": 46,
+              "fp": 54,
+              "fn": 0,
+              "precision": 0.46,
+              "recall": 1.0
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "truck": {
+              "truck": 46
+            },
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "truck": 8,
+              "car": 72
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 46,
+                "matched": 41,
+                "recall": 0.8913043478260869
+              },
+              "15–30 m": {
+                "visible": 46,
+                "matched": 46,
+                "recall": 1.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 92,
+                "matched": 87,
+                "recall": 0.9456521739130435
+              }
+            }
+          },
+          "matched_annotations": 87,
+          "unmatched_annotations": 5,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_01_straight_follow__neural_overcast": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 4
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 4
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 4
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 4
+        }
+      },
+      "p5_nom_05_stationary_lead_stop__neural_dusk": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 21,
+            "fp": 7,
+            "fn": 25,
+            "precision": 0.75,
+            "recall": 0.45652173913043476
+          },
+          "class_aware": {
+            "tp": 6,
+            "fp": 22,
+            "fn": 40,
+            "precision": 0.21428571428571427,
+            "recall": 0.13043478260869565
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 40,
+              "precision": 1.0,
+              "recall": 0.13043478260869565
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 21,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 21,
+              "background": 25
+            },
+            "background": {
+              "bus": 1,
+              "car": 6
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 6,
+                "recall": 0.46153846153846156
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 6,
+                "recall": 0.13043478260869565
+              }
+            }
+          },
+          "matched_annotations": 6,
+          "unmatched_annotations": 40,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 21,
+            "fp": 7,
+            "fn": 25,
+            "precision": 0.75,
+            "recall": 0.45652173913043476
+          },
+          "class_aware": {
+            "tp": 6,
+            "fp": 22,
+            "fn": 40,
+            "precision": 0.21428571428571427,
+            "recall": 0.13043478260869565
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 40,
+              "precision": 1.0,
+              "recall": 0.13043478260869565
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 21,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 21,
+              "background": 25
+            },
+            "background": {
+              "bus": 1,
+              "car": 6
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 6,
+                "recall": 0.46153846153846156
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 6,
+                "recall": 0.13043478260869565
+              }
+            }
+          },
+          "matched_annotations": 6,
+          "unmatched_annotations": 40,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_01_straight_follow__neural_glare": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 5,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "stop_sign": 41,
+              "car": 5
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 46
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 5,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "stop_sign": 41,
+              "car": 5
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 46
+        }
+      },
+      "pooled": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 389,
+          "visible_annotations": 271,
+          "class_agnostic": {
+            "tp": 238,
+            "fp": 315,
+            "fn": 33,
+            "precision": 0.43037974683544306,
+            "recall": 0.8782287822878229
+          },
+          "class_aware": {
+            "tp": 112,
+            "fp": 441,
+            "fn": 159,
+            "precision": 0.20253164556962025,
+            "recall": 0.4132841328413284
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 66,
+              "fp": 183,
+              "fn": 113,
+              "precision": 0.26506024096385544,
+              "recall": 0.3687150837988827
+            },
+            "person": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 43,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 46,
+              "fp": 168,
+              "fn": 0,
+              "precision": 0.21495327102803738,
+              "recall": 1.0
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 249,
+              "truck": 14,
+              "traffic_light": 5,
+              "bus": 6,
+              "stop_sign": 41
+            },
+            "car": {
+              "truck": 154,
+              "background": 25
+            },
+            "person": {
+              "traffic_light": 38,
+              "background": 8
+            },
+            "truck": {
+              "truck": 46
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 176,
+                "matched": 46,
+                "recall": 0.26136363636363635
+              },
+              "30–50 m": {
+                "visible": 95,
+                "matched": 66,
+                "recall": 0.6947368421052632
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 271,
+                "matched": 112,
+                "recall": 0.4132841328413284
+              }
+            }
+          },
+          "matched_annotations": 112,
+          "unmatched_annotations": 159,
+          "empty_scene_false_positives": 196
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 389,
+          "visible_annotations": 271,
+          "class_agnostic": {
+            "tp": 238,
+            "fp": 315,
+            "fn": 33,
+            "precision": 0.43037974683544306,
+            "recall": 0.8782287822878229
+          },
+          "class_aware": {
+            "tp": 112,
+            "fp": 441,
+            "fn": 159,
+            "precision": 0.20253164556962025,
+            "recall": 0.4132841328413284
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 6,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 66,
+              "fp": 183,
+              "fn": 113,
+              "precision": 0.26506024096385544,
+              "recall": 0.3687150837988827
+            },
+            "person": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 43,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 46,
+              "fp": 168,
+              "fn": 0,
+              "precision": 0.21495327102803738,
+              "recall": 1.0
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 249,
+              "truck": 14,
+              "traffic_light": 5,
+              "bus": 6,
+              "stop_sign": 41
+            },
+            "car": {
+              "truck": 154,
+              "background": 25
+            },
+            "person": {
+              "traffic_light": 38,
+              "background": 8
+            },
+            "truck": {
+              "truck": 46
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 176,
+                "matched": 46,
+                "recall": 0.26136363636363635
+              },
+              "30–50 m": {
+                "visible": 95,
+                "matched": 66,
+                "recall": 0.6947368421052632
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 271,
+                "matched": 112,
+                "recall": 0.4132841328413284
+              }
+            }
+          },
+          "matched_annotations": 112,
+          "unmatched_annotations": 159,
+          "empty_scene_false_positives": 196
+        }
+      }
+    },
+    "D1_robust_loc_no_memory": {
+      "p5_nom_01_straight_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_02_curved_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 20,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 20,
+              "truck": 2
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 22
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 7,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 7
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 7
+        }
+      },
+      "p5_nom_06_moving_lead_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 41,
+          "class_agnostic": {
+            "tp": 41,
+            "fp": 32,
+            "fn": 0,
+            "precision": 0.5616438356164384,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 11,
+            "fp": 62,
+            "fn": 30,
+            "precision": 0.1506849315068493,
+            "recall": 0.2682926829268293
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 11,
+              "fp": 2,
+              "fn": 30,
+              "precision": 0.8461538461538461,
+              "recall": 0.2682926829268293
+            },
+            "person": {
+              "tp": 0,
+              "fp": 13,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 41
+            },
+            "background": {
+              "person": 13,
+              "traffic_light": 2,
+              "car": 13,
+              "bus": 4
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 24,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "30–50 m": {
+                "visible": 17,
+                "matched": 11,
+                "recall": 0.6470588235294118
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 41,
+                "matched": 11,
+                "recall": 0.2682926829268293
+              }
+            }
+          },
+          "matched_annotations": 11,
+          "unmatched_annotations": 30,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 41,
+          "class_agnostic": {
+            "tp": 41,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.7321428571428571,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 56,
+            "fn": 41,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 41,
+              "precision": null,
+              "recall": 0.0
+            },
+            "person": {
+              "tp": 0,
+              "fp": 13,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 41
+            },
+            "background": {
+              "person": 13,
+              "traffic_light": 2
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 24,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "30–50 m": {
+                "visible": 17,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 41,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 41,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_05_stationary_lead_stop__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 8,
+            "fn": 0,
+            "precision": 0.8518518518518519,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 8,
+            "fp": 46,
+            "fn": 38,
+            "precision": 0.14814814814814814,
+            "recall": 0.17391304347826086
+          },
+          "per_class": {
+            "car": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 38,
+              "precision": 1.0,
+              "recall": 0.17391304347826086
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "car": 8
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 7,
+                "recall": 0.5384615384615384
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 1,
+                "recall": 0.030303030303030304
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 8,
+                "recall": 0.17391304347826086
+              }
+            }
+          },
+          "matched_annotations": 8,
+          "unmatched_annotations": 38,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_chal_03_crossing_pedestrian__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 33,
+            "fp": 5,
+            "fn": 13,
+            "precision": 0.868421052631579,
+            "recall": 0.717391304347826
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 38,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "person": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 38,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "background": {
+              "traffic_light": 5
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 40,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 33,
+            "fp": 5,
+            "fn": 13,
+            "precision": 0.868421052631579,
+            "recall": 0.717391304347826
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 38,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "person": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 38,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "background": {
+              "traffic_light": 5
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 40,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_chal_05_occluded_obstacle__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 92,
+          "class_agnostic": {
+            "tp": 92,
+            "fp": 95,
+            "fn": 0,
+            "precision": 0.4919786096256685,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 84,
+            "fp": 103,
+            "fn": 8,
+            "precision": 0.44919786096256686,
+            "recall": 0.9130434782608695
+          },
+          "per_class": {
+            "car": {
+              "tp": 38,
+              "fp": 15,
+              "fn": 8,
+              "precision": 0.7169811320754716,
+              "recall": 0.8260869565217391
+            },
+            "truck": {
+              "tp": 46,
+              "fp": 88,
+              "fn": 0,
+              "precision": 0.34328358208955223,
+              "recall": 1.0
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "truck": {
+              "truck": 46
+            },
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "truck": 42,
+              "car": 53
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 46,
+                "matched": 38,
+                "recall": 0.8260869565217391
+              },
+              "15–30 m": {
+                "visible": 46,
+                "matched": 46,
+                "recall": 1.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 92,
+                "matched": 84,
+                "recall": 0.9130434782608695
+              }
+            }
+          },
+          "matched_annotations": 84,
+          "unmatched_annotations": 8,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 92,
+          "class_agnostic": {
+            "tp": 90,
+            "fp": 37,
+            "fn": 2,
+            "precision": 0.7086614173228346,
+            "recall": 0.9782608695652174
+          },
+          "class_aware": {
+            "tp": 45,
+            "fp": 82,
+            "fn": 47,
+            "precision": 0.3543307086614173,
+            "recall": 0.4891304347826087
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "truck": {
+              "tp": 45,
+              "fp": 82,
+              "fn": 1,
+              "precision": 0.3543307086614173,
+              "recall": 0.9782608695652174
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "background": 1,
+              "truck": 45
+            },
+            "truck": {
+              "background": 1,
+              "truck": 45
+            },
+            "background": {
+              "truck": 37
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 46,
+                "matched": 45,
+                "recall": 0.9782608695652174
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 92,
+                "matched": 45,
+                "recall": 0.4891304347826087
+              }
+            }
+          },
+          "matched_annotations": 45,
+          "unmatched_annotations": 47,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_01_straight_follow__neural_overcast": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_05_stationary_lead_stop__neural_dusk": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 66,
+            "fn": 0,
+            "precision": 0.4107142857142857,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 8,
+            "fp": 104,
+            "fn": 38,
+            "precision": 0.07142857142857142,
+            "recall": 0.17391304347826086
+          },
+          "per_class": {
+            "car": {
+              "tp": 8,
+              "fp": 3,
+              "fn": 38,
+              "precision": 0.7272727272727273,
+              "recall": 0.17391304347826086
+            },
+            "person": {
+              "tp": 0,
+              "fp": 54,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 47,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "car": 11,
+              "truck": 1,
+              "person": 54
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 6,
+                "recall": 0.46153846153846156
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 2,
+                "recall": 0.06060606060606061
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 8,
+                "recall": 0.17391304347826086
+              }
+            }
+          },
+          "matched_annotations": 8,
+          "unmatched_annotations": 38,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 54,
+            "fn": 0,
+            "precision": 0.46,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 100,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "person": {
+              "tp": 0,
+              "fp": 54,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "person": 54
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_01_straight_follow__neural_glare": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 5,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "stop_sign": 41,
+              "car": 5
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 46
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 43,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 43,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "stop_sign": 41,
+              "car": 2
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 43
+        }
+      },
+      "pooled": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 389,
+          "visible_annotations": 271,
+          "class_agnostic": {
+            "tp": 258,
+            "fp": 274,
+            "fn": 13,
+            "precision": 0.4849624060150376,
+            "recall": 0.9520295202952029
+          },
+          "class_aware": {
+            "tp": 111,
+            "fp": 421,
+            "fn": 160,
+            "precision": 0.20864661654135339,
+            "recall": 0.4095940959409594
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 65,
+              "fp": 45,
+              "fn": 114,
+              "precision": 0.5909090909090909,
+              "recall": 0.36312849162011174
+            },
+            "person": {
+              "tp": 0,
+              "fp": 67,
+              "fn": 46,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 40,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 46,
+              "fp": 224,
+              "fn": 0,
+              "precision": 0.17037037037037037,
+              "recall": 1.0
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 110,
+              "truck": 45,
+              "person": 67,
+              "traffic_light": 7,
+              "bus": 4,
+              "stop_sign": 41
+            },
+            "car": {
+              "truck": 179
+            },
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "truck": {
+              "truck": 46
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 176,
+                "matched": 49,
+                "recall": 0.2784090909090909
+              },
+              "30–50 m": {
+                "visible": 95,
+                "matched": 62,
+                "recall": 0.6526315789473685
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 271,
+                "matched": 111,
+                "recall": 0.4095940959409594
+              }
+            }
+          },
+          "matched_annotations": 111,
+          "unmatched_annotations": 160,
+          "empty_scene_false_positives": 68
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 389,
+          "visible_annotations": 271,
+          "class_agnostic": {
+            "tp": 256,
+            "fp": 161,
+            "fn": 15,
+            "precision": 0.6139088729016786,
+            "recall": 0.9446494464944649
+          },
+          "class_aware": {
+            "tp": 45,
+            "fp": 372,
+            "fn": 226,
+            "precision": 0.1079136690647482,
+            "recall": 0.16605166051660517
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 9,
+              "fn": 179,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "person": {
+              "tp": 0,
+              "fp": 67,
+              "fn": 46,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 40,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 45,
+              "fp": 215,
+              "fn": 1,
+              "precision": 0.17307692307692307,
+              "recall": 0.9782608695652174
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 9,
+              "person": 67,
+              "traffic_light": 7,
+              "truck": 37,
+              "stop_sign": 41
+            },
+            "car": {
+              "truck": 178,
+              "background": 1
+            },
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "truck": {
+              "background": 1,
+              "truck": 45
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 176,
+                "matched": 45,
+                "recall": 0.2556818181818182
+              },
+              "30–50 m": {
+                "visible": 95,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 271,
+                "matched": 45,
+                "recall": 0.16605166051660517
+              }
+            }
+          },
+          "matched_annotations": 45,
+          "unmatched_annotations": 226,
+          "empty_scene_false_positives": 50
+        }
+      }
+    },
+    "D2_temporal_memory_ideal_pose_assisted": {
+      "p5_nom_01_straight_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_02_curved_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 20,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 20,
+              "truck": 2
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 22
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 7,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 7
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 7
+        }
+      },
+      "p5_nom_06_moving_lead_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 41,
+          "class_agnostic": {
+            "tp": 41,
+            "fp": 32,
+            "fn": 0,
+            "precision": 0.5616438356164384,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 11,
+            "fp": 62,
+            "fn": 30,
+            "precision": 0.1506849315068493,
+            "recall": 0.2682926829268293
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 11,
+              "fp": 2,
+              "fn": 30,
+              "precision": 0.8461538461538461,
+              "recall": 0.2682926829268293
+            },
+            "person": {
+              "tp": 0,
+              "fp": 13,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 41
+            },
+            "background": {
+              "person": 13,
+              "traffic_light": 2,
+              "car": 13,
+              "bus": 4
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 24,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "30–50 m": {
+                "visible": 17,
+                "matched": 11,
+                "recall": 0.6470588235294118
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 41,
+                "matched": 11,
+                "recall": 0.2682926829268293
+              }
+            }
+          },
+          "matched_annotations": 11,
+          "unmatched_annotations": 30,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 41,
+          "class_agnostic": {
+            "tp": 41,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.7321428571428571,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 56,
+            "fn": 41,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 41,
+              "precision": null,
+              "recall": 0.0
+            },
+            "person": {
+              "tp": 0,
+              "fp": 13,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 41
+            },
+            "background": {
+              "person": 13,
+              "traffic_light": 2
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 24,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "30–50 m": {
+                "visible": 17,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 41,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 41,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_05_stationary_lead_stop__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 8,
+            "fn": 0,
+            "precision": 0.8518518518518519,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 8,
+            "fp": 46,
+            "fn": 38,
+            "precision": 0.14814814814814814,
+            "recall": 0.17391304347826086
+          },
+          "per_class": {
+            "car": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 38,
+              "precision": 1.0,
+              "recall": 0.17391304347826086
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "car": 8
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 7,
+                "recall": 0.5384615384615384
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 1,
+                "recall": 0.030303030303030304
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 8,
+                "recall": 0.17391304347826086
+              }
+            }
+          },
+          "matched_annotations": 8,
+          "unmatched_annotations": 38,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_chal_03_crossing_pedestrian__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 33,
+            "fp": 5,
+            "fn": 13,
+            "precision": 0.868421052631579,
+            "recall": 0.717391304347826
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 38,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "person": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 38,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "background": {
+              "traffic_light": 5
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 40,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 33,
+            "fp": 5,
+            "fn": 13,
+            "precision": 0.868421052631579,
+            "recall": 0.717391304347826
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 38,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "person": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 38,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "background": {
+              "traffic_light": 5
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 40,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_chal_05_occluded_obstacle__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 92,
+          "class_agnostic": {
+            "tp": 92,
+            "fp": 95,
+            "fn": 0,
+            "precision": 0.4919786096256685,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 84,
+            "fp": 103,
+            "fn": 8,
+            "precision": 0.44919786096256686,
+            "recall": 0.9130434782608695
+          },
+          "per_class": {
+            "car": {
+              "tp": 38,
+              "fp": 15,
+              "fn": 8,
+              "precision": 0.7169811320754716,
+              "recall": 0.8260869565217391
+            },
+            "truck": {
+              "tp": 46,
+              "fp": 88,
+              "fn": 0,
+              "precision": 0.34328358208955223,
+              "recall": 1.0
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "truck": {
+              "truck": 46
+            },
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "truck": 42,
+              "car": 53
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 46,
+                "matched": 38,
+                "recall": 0.8260869565217391
+              },
+              "15–30 m": {
+                "visible": 46,
+                "matched": 46,
+                "recall": 1.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 92,
+                "matched": 84,
+                "recall": 0.9130434782608695
+              }
+            }
+          },
+          "matched_annotations": 84,
+          "unmatched_annotations": 8,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 92,
+          "class_agnostic": {
+            "tp": 90,
+            "fp": 37,
+            "fn": 2,
+            "precision": 0.7086614173228346,
+            "recall": 0.9782608695652174
+          },
+          "class_aware": {
+            "tp": 45,
+            "fp": 82,
+            "fn": 47,
+            "precision": 0.3543307086614173,
+            "recall": 0.4891304347826087
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "truck": {
+              "tp": 45,
+              "fp": 82,
+              "fn": 1,
+              "precision": 0.3543307086614173,
+              "recall": 0.9782608695652174
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "background": 1,
+              "truck": 45
+            },
+            "truck": {
+              "background": 1,
+              "truck": 45
+            },
+            "background": {
+              "truck": 37
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 46,
+                "matched": 45,
+                "recall": 0.9782608695652174
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 92,
+                "matched": 45,
+                "recall": 0.4891304347826087
+              }
+            }
+          },
+          "matched_annotations": 45,
+          "unmatched_annotations": 47,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_01_straight_follow__neural_overcast": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_05_stationary_lead_stop__neural_dusk": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 66,
+            "fn": 0,
+            "precision": 0.4107142857142857,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 8,
+            "fp": 104,
+            "fn": 38,
+            "precision": 0.07142857142857142,
+            "recall": 0.17391304347826086
+          },
+          "per_class": {
+            "car": {
+              "tp": 8,
+              "fp": 3,
+              "fn": 38,
+              "precision": 0.7272727272727273,
+              "recall": 0.17391304347826086
+            },
+            "person": {
+              "tp": 0,
+              "fp": 54,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 47,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "car": 11,
+              "truck": 1,
+              "person": 54
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 6,
+                "recall": 0.46153846153846156
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 2,
+                "recall": 0.06060606060606061
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 8,
+                "recall": 0.17391304347826086
+              }
+            }
+          },
+          "matched_annotations": 8,
+          "unmatched_annotations": 38,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 54,
+            "fn": 0,
+            "precision": 0.46,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 100,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "person": {
+              "tp": 0,
+              "fp": 54,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "person": 54
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_01_straight_follow__neural_glare": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 5,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "stop_sign": 41,
+              "car": 5
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 46
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 43,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 43,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "stop_sign": 41,
+              "car": 2
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 43
+        }
+      },
+      "pooled": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 389,
+          "visible_annotations": 271,
+          "class_agnostic": {
+            "tp": 258,
+            "fp": 274,
+            "fn": 13,
+            "precision": 0.4849624060150376,
+            "recall": 0.9520295202952029
+          },
+          "class_aware": {
+            "tp": 111,
+            "fp": 421,
+            "fn": 160,
+            "precision": 0.20864661654135339,
+            "recall": 0.4095940959409594
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 65,
+              "fp": 45,
+              "fn": 114,
+              "precision": 0.5909090909090909,
+              "recall": 0.36312849162011174
+            },
+            "person": {
+              "tp": 0,
+              "fp": 67,
+              "fn": 46,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 40,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 46,
+              "fp": 224,
+              "fn": 0,
+              "precision": 0.17037037037037037,
+              "recall": 1.0
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 110,
+              "truck": 45,
+              "person": 67,
+              "traffic_light": 7,
+              "bus": 4,
+              "stop_sign": 41
+            },
+            "car": {
+              "truck": 179
+            },
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "truck": {
+              "truck": 46
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 176,
+                "matched": 49,
+                "recall": 0.2784090909090909
+              },
+              "30–50 m": {
+                "visible": 95,
+                "matched": 62,
+                "recall": 0.6526315789473685
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 271,
+                "matched": 111,
+                "recall": 0.4095940959409594
+              }
+            }
+          },
+          "matched_annotations": 111,
+          "unmatched_annotations": 160,
+          "empty_scene_false_positives": 68
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 389,
+          "visible_annotations": 271,
+          "class_agnostic": {
+            "tp": 256,
+            "fp": 161,
+            "fn": 15,
+            "precision": 0.6139088729016786,
+            "recall": 0.9446494464944649
+          },
+          "class_aware": {
+            "tp": 45,
+            "fp": 372,
+            "fn": 226,
+            "precision": 0.1079136690647482,
+            "recall": 0.16605166051660517
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 9,
+              "fn": 179,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "person": {
+              "tp": 0,
+              "fp": 67,
+              "fn": 46,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 40,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 45,
+              "fp": 215,
+              "fn": 1,
+              "precision": 0.17307692307692307,
+              "recall": 0.9782608695652174
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 9,
+              "person": 67,
+              "traffic_light": 7,
+              "truck": 37,
+              "stop_sign": 41
+            },
+            "car": {
+              "truck": 178,
+              "background": 1
+            },
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "truck": {
+              "background": 1,
+              "truck": 45
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 176,
+                "matched": 45,
+                "recall": 0.2556818181818182
+              },
+              "30–50 m": {
+                "visible": 95,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 271,
+                "matched": 45,
+                "recall": 0.16605166051660517
+              }
+            }
+          },
+          "matched_annotations": 45,
+          "unmatched_annotations": 226,
+          "empty_scene_false_positives": 50
+        }
+      }
+    },
+    "D3_temporal_memory_noisy_odometry": {
+      "p5_nom_01_straight_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_02_curved_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 22,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 20,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 20,
+              "truck": 2
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 22
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 7,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 7
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 7
+        }
+      },
+      "p5_nom_06_moving_lead_follow__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 41,
+          "class_agnostic": {
+            "tp": 41,
+            "fp": 32,
+            "fn": 0,
+            "precision": 0.5616438356164384,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 11,
+            "fp": 62,
+            "fn": 30,
+            "precision": 0.1506849315068493,
+            "recall": 0.2682926829268293
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 11,
+              "fp": 2,
+              "fn": 30,
+              "precision": 0.8461538461538461,
+              "recall": 0.2682926829268293
+            },
+            "person": {
+              "tp": 0,
+              "fp": 13,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 41
+            },
+            "background": {
+              "person": 13,
+              "traffic_light": 2,
+              "car": 13,
+              "bus": 4
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 24,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "30–50 m": {
+                "visible": 17,
+                "matched": 11,
+                "recall": 0.6470588235294118
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 41,
+                "matched": 11,
+                "recall": 0.2682926829268293
+              }
+            }
+          },
+          "matched_annotations": 11,
+          "unmatched_annotations": 30,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 41,
+          "class_agnostic": {
+            "tp": 41,
+            "fp": 15,
+            "fn": 0,
+            "precision": 0.7321428571428571,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 56,
+            "fn": 41,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 41,
+              "precision": null,
+              "recall": 0.0
+            },
+            "person": {
+              "tp": 0,
+              "fp": 13,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 41
+            },
+            "background": {
+              "person": 13,
+              "traffic_light": 2
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 24,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "30–50 m": {
+                "visible": 17,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 41,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 41,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_05_stationary_lead_stop__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 8,
+            "fn": 0,
+            "precision": 0.8518518518518519,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 8,
+            "fp": 46,
+            "fn": 38,
+            "precision": 0.14814814814814814,
+            "recall": 0.17391304347826086
+          },
+          "per_class": {
+            "car": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 38,
+              "precision": 1.0,
+              "recall": 0.17391304347826086
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "car": 8
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 7,
+                "recall": 0.5384615384615384
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 1,
+                "recall": 0.030303030303030304
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 8,
+                "recall": 0.17391304347826086
+              }
+            }
+          },
+          "matched_annotations": 8,
+          "unmatched_annotations": 38,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_chal_03_crossing_pedestrian__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 33,
+            "fp": 5,
+            "fn": 13,
+            "precision": 0.868421052631579,
+            "recall": 0.717391304347826
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 38,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "person": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 38,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "background": {
+              "traffic_light": 5
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 40,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 33,
+            "fp": 5,
+            "fn": 13,
+            "precision": 0.868421052631579,
+            "recall": 0.717391304347826
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 38,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "person": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 38,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "background": {
+              "traffic_light": 5
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 6,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 40,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_chal_05_occluded_obstacle__neural_daylight": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 92,
+          "class_agnostic": {
+            "tp": 92,
+            "fp": 95,
+            "fn": 0,
+            "precision": 0.4919786096256685,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 84,
+            "fp": 103,
+            "fn": 8,
+            "precision": 0.44919786096256686,
+            "recall": 0.9130434782608695
+          },
+          "per_class": {
+            "car": {
+              "tp": 38,
+              "fp": 15,
+              "fn": 8,
+              "precision": 0.7169811320754716,
+              "recall": 0.8260869565217391
+            },
+            "truck": {
+              "tp": 46,
+              "fp": 88,
+              "fn": 0,
+              "precision": 0.34328358208955223,
+              "recall": 1.0
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "truck": {
+              "truck": 46
+            },
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "truck": 42,
+              "car": 53
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 46,
+                "matched": 38,
+                "recall": 0.8260869565217391
+              },
+              "15–30 m": {
+                "visible": 46,
+                "matched": 46,
+                "recall": 1.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 92,
+                "matched": 84,
+                "recall": 0.9130434782608695
+              }
+            }
+          },
+          "matched_annotations": 84,
+          "unmatched_annotations": 8,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 92,
+          "class_agnostic": {
+            "tp": 90,
+            "fp": 37,
+            "fn": 2,
+            "precision": 0.7086614173228346,
+            "recall": 0.9782608695652174
+          },
+          "class_aware": {
+            "tp": 45,
+            "fp": 82,
+            "fn": 47,
+            "precision": 0.3543307086614173,
+            "recall": 0.4891304347826087
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "truck": {
+              "tp": 45,
+              "fp": 82,
+              "fn": 1,
+              "precision": 0.3543307086614173,
+              "recall": 0.9782608695652174
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "background": 1,
+              "truck": 45
+            },
+            "truck": {
+              "background": 1,
+              "truck": 45
+            },
+            "background": {
+              "truck": 37
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 46,
+                "matched": 45,
+                "recall": 0.9782608695652174
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 92,
+                "matched": 45,
+                "recall": 0.4891304347826087
+              }
+            }
+          },
+          "matched_annotations": 45,
+          "unmatched_annotations": 47,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_01_straight_follow__neural_overcast": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null
+          },
+          "per_class": {},
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {},
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_05_stationary_lead_stop__neural_dusk": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 66,
+            "fn": 0,
+            "precision": 0.4107142857142857,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 8,
+            "fp": 104,
+            "fn": 38,
+            "precision": 0.07142857142857142,
+            "recall": 0.17391304347826086
+          },
+          "per_class": {
+            "car": {
+              "tp": 8,
+              "fp": 3,
+              "fn": 38,
+              "precision": 0.7272727272727273,
+              "recall": 0.17391304347826086
+            },
+            "person": {
+              "tp": 0,
+              "fp": 54,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 47,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "car": 11,
+              "truck": 1,
+              "person": 54
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 6,
+                "recall": 0.46153846153846156
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 2,
+                "recall": 0.06060606060606061
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 8,
+                "recall": 0.17391304347826086
+              }
+            }
+          },
+          "matched_annotations": 8,
+          "unmatched_annotations": 38,
+          "empty_scene_false_positives": 0
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 46,
+          "visible_annotations": 46,
+          "class_agnostic": {
+            "tp": 46,
+            "fp": 54,
+            "fn": 0,
+            "precision": 0.46,
+            "recall": 1.0
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 100,
+            "fn": 46,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 46,
+              "precision": null,
+              "recall": 0.0
+            },
+            "person": {
+              "tp": 0,
+              "fp": 54,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 0,
+              "fp": 46,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "car": {
+              "truck": 46
+            },
+            "background": {
+              "person": 54
+            }
+          },
+          "slices": {
+            "distance": {
+              "30–50 m": {
+                "visible": 13,
+                "matched": 0,
+                "recall": 0.0
+              },
+              "15–30 m": {
+                "visible": 33,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 46,
+                "matched": 0,
+                "recall": 0.0
+              }
+            }
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 46,
+          "empty_scene_false_positives": 0
+        }
+      },
+      "p5_nom_01_straight_follow__neural_glare": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 46,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 5,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "stop_sign": 41,
+              "car": 5
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 46
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 41,
+          "visible_annotations": 0,
+          "class_agnostic": {
+            "tp": 0,
+            "fp": 43,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "class_aware": {
+            "tp": 0,
+            "fp": 43,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            }
+          },
+          "protected_class_recall": {
+            "person": null,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "stop_sign": 41,
+              "car": 2
+            }
+          },
+          "slices": {
+            "distance": {},
+            "visibility": {}
+          },
+          "matched_annotations": 0,
+          "unmatched_annotations": 0,
+          "empty_scene_false_positives": 43
+        }
+      },
+      "pooled": {
+        "raw": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 389,
+          "visible_annotations": 271,
+          "class_agnostic": {
+            "tp": 258,
+            "fp": 274,
+            "fn": 13,
+            "precision": 0.4849624060150376,
+            "recall": 0.9520295202952029
+          },
+          "class_aware": {
+            "tp": 111,
+            "fp": 421,
+            "fn": 160,
+            "precision": 0.20864661654135339,
+            "recall": 0.4095940959409594
+          },
+          "per_class": {
+            "bus": {
+              "tp": 0,
+              "fp": 4,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "car": {
+              "tp": 65,
+              "fp": 45,
+              "fn": 114,
+              "precision": 0.5909090909090909,
+              "recall": 0.36312849162011174
+            },
+            "person": {
+              "tp": 0,
+              "fp": 67,
+              "fn": 46,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 40,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 46,
+              "fp": 224,
+              "fn": 0,
+              "precision": 0.17037037037037037,
+              "recall": 1.0
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 110,
+              "truck": 45,
+              "person": 67,
+              "traffic_light": 7,
+              "bus": 4,
+              "stop_sign": 41
+            },
+            "car": {
+              "truck": 179
+            },
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "truck": {
+              "truck": 46
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 176,
+                "matched": 49,
+                "recall": 0.2784090909090909
+              },
+              "30–50 m": {
+                "visible": 95,
+                "matched": 62,
+                "recall": 0.6526315789473685
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 271,
+                "matched": 111,
+                "recall": 0.4095940959409594
+              }
+            }
+          },
+          "matched_annotations": 111,
+          "unmatched_annotations": 160,
+          "empty_scene_false_positives": 68
+        },
+        "processed": {
+          "protocol": "7.1.0-semantic-evaluation",
+          "frames": 389,
+          "visible_annotations": 271,
+          "class_agnostic": {
+            "tp": 256,
+            "fp": 161,
+            "fn": 15,
+            "precision": 0.6139088729016786,
+            "recall": 0.9446494464944649
+          },
+          "class_aware": {
+            "tp": 45,
+            "fp": 372,
+            "fn": 226,
+            "precision": 0.1079136690647482,
+            "recall": 0.16605166051660517
+          },
+          "per_class": {
+            "car": {
+              "tp": 0,
+              "fp": 9,
+              "fn": 179,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "person": {
+              "tp": 0,
+              "fp": 67,
+              "fn": 46,
+              "precision": 0.0,
+              "recall": 0.0
+            },
+            "stop_sign": {
+              "tp": 0,
+              "fp": 41,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "traffic_light": {
+              "tp": 0,
+              "fp": 40,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null
+            },
+            "truck": {
+              "tp": 45,
+              "fp": 215,
+              "fn": 1,
+              "precision": 0.17307692307692307,
+              "recall": 0.9782608695652174
+            }
+          },
+          "protected_class_recall": {
+            "person": 0.0,
+            "bicycle": null,
+            "motorcycle": null
+          },
+          "confusion": {
+            "background": {
+              "car": 9,
+              "person": 67,
+              "traffic_light": 7,
+              "truck": 37,
+              "stop_sign": 41
+            },
+            "car": {
+              "truck": 178,
+              "background": 1
+            },
+            "person": {
+              "traffic_light": 33,
+              "background": 13
+            },
+            "truck": {
+              "background": 1,
+              "truck": 45
+            }
+          },
+          "slices": {
+            "distance": {
+              "15–30 m": {
+                "visible": 176,
+                "matched": 45,
+                "recall": 0.2556818181818182
+              },
+              "30–50 m": {
+                "visible": 95,
+                "matched": 0,
+                "recall": 0.0
+              }
+            },
+            "visibility": {
+              "0.50–1.00": {
+                "visible": 271,
+                "matched": 45,
+                "recall": 0.16605166051660517
+              }
+            }
+          },
+          "matched_annotations": 45,
+          "unmatched_annotations": 226,
+          "empty_scene_false_positives": 50
+        }
+      }
+    }
+  }
+}

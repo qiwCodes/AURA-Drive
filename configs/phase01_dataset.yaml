@@ -1,0 +1,24 @@
+# Phase 01 Authorized Selective comma10k Dataset Acquisition Configuration
+# Scope: Original road-facing trainable imgs/ and masks/ pairs ONLY (~6.61 GiB)
+
+dataset:
+  name: comma10k
+  repository: https://github.com/commaai/comma10k
+  api_base_url: https://api.github.com/repos/commaai/comma10k
+  raw_base_url: https://raw.githubusercontent.com/commaai/comma10k/6c205fe4c43cc53b2b1befafb1060d0606555027
+  commit: "6c205fe4c43cc53b2b1befafb1060d0606555027"
+  license: MIT
+
+acquisition:
+  target_dir: data/raw/comma10k
+  authorized_image_dir: imgs
+  authorized_mask_dir: masks
+  trainable_list_path: files_trainable
+  expected_trainable_pairs: 9880
+  expected_total_repo_pairs: 9888
+  max_workers: 12
+  request_timeout_sec: 30
+  max_retries: 5
+  backoff_base_sec: 0.5
+  backoff_max_sec: 16.0
+  min_free_disk_gb: 20.0

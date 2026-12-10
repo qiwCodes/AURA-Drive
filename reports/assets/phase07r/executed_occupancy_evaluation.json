@@ -1,0 +1,3695 @@
+{
+  "schema_version": "7.1.0-executed-occupancy",
+  "profiles": {
+    "D0_accelerated_baseline": [
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 5.748,
+        "e2e_fps": 7.132,
+        "rtf": 0.6958,
+        "cuda_peak_reserved_mib": 284.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 3,
+        "micro_precision": 0.0,
+        "micro_recall": null,
+        "mean_seg_miou": 0.452,
+        "neural_road_available_ratio": 0.9512
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 7.744103812232771,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.6453419843527309,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.184500700601553,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_02_curved_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_02_curved_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 5.087,
+        "e2e_fps": 8.06,
+        "rtf": 0.7864,
+        "cuda_peak_reserved_mib": 284.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 7.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.185 m/s > 0.850 m/s",
+          "Route completion ratio 0.645 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 7.744,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.6453,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.2911,
+        "speed_rmse_mps": 3.1845,
+        "tp": 0,
+        "fp": 143,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 143,
+        "micro_precision": 0.0,
+        "micro_recall": null,
+        "mean_seg_miou": 0.4122,
+        "neural_road_available_ratio": 0.6829
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 11.012869382559714,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.9177391152133095,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": true,
+          "phase07_progress_criterion_met": true,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 4.14520232313627,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_06_moving_lead_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_06_moving_lead_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 6.032,
+        "e2e_fps": 6.797,
+        "rtf": 0.6631,
+        "cuda_peak_reserved_mib": 284.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 11.01 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 4.145 m/s > 0.850 m/s"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": true,
+        "collision_count": 0,
+        "total_progress_m": 11.013,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.9177,
+        "min_clearance_m": 21.639,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 4.1452,
+        "tp": 41,
+        "fp": 21,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.6613,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.6241,
+        "neural_road_available_ratio": 0.9756
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 9.863319195889938,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.8219432663241615,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.593901644522979,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_05_stationary_lead_stop__neural_daylight",
+        "base_scenario_id": "p5_nom_05_stationary_lead_stop",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 6.09,
+        "e2e_fps": 7.553,
+        "rtf": 0.7389,
+        "cuda_peak_reserved_mib": 284.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Speed RMSE 3.594 m/s > 0.850 m/s",
+          "Route completion ratio 0.822 < 0.850"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 9.863,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.8219,
+        "min_clearance_m": 23.637,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.5939,
+        "tp": 46,
+        "fp": 9,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.8364,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.631,
+        "neural_road_available_ratio": 0.9565
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.283923618454351,
+          "speed_rmse_criterion_met": null,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_chal_03_crossing_pedestrian__neural_daylight",
+        "base_scenario_id": "p5_chal_03_crossing_pedestrian",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 8.176,
+        "e2e_fps": 5.626,
+        "rtf": 0.5504,
+        "cuda_peak_reserved_mib": 284.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": 22.662,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.2839,
+        "tp": 38,
+        "fp": 2,
+        "fn": 8,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.95,
+        "micro_recall": 0.8261,
+        "mean_seg_miou": 0.5614,
+        "neural_road_available_ratio": 0.6739
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 7.765822776796533,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.6471518980663777,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.0127029750427177,
+          "speed_rmse_criterion_met": null,
+          "frozen_evaluator_passed": true,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_chal_05_occluded_obstacle__neural_daylight",
+        "base_scenario_id": "p5_chal_05_occluded_obstacle",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 6.885,
+        "e2e_fps": 6.681,
+        "rtf": 0.6536,
+        "cuda_peak_reserved_mib": 284.0,
+        "evaluator_passed": true,
+        "evaluator_failures": [],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 7.766,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.6472,
+        "min_clearance_m": 13.199,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.0127,
+        "tp": 92,
+        "fp": 80,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.5349,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.5709,
+        "neural_road_available_ratio": 0.9348
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_overcast",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "overcast",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 5.21,
+        "e2e_fps": 7.87,
+        "rtf": 0.7678,
+        "cuda_peak_reserved_mib": 284.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 4,
+        "micro_precision": 0.0,
+        "micro_recall": null,
+        "mean_seg_miou": 0.4504,
+        "neural_road_available_ratio": 0.9512
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 9.86130451859857,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.8217753765498809,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.6067231950083047,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_05_stationary_lead_stop__neural_dusk",
+        "base_scenario_id": "p5_nom_05_stationary_lead_stop",
+        "lighting": "dusk",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 6.032,
+        "e2e_fps": 7.626,
+        "rtf": 0.746,
+        "cuda_peak_reserved_mib": 284.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Speed RMSE 3.607 m/s > 0.850 m/s",
+          "Route completion ratio 0.822 < 0.850"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 9.861,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.8218,
+        "min_clearance_m": 23.639,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.6067,
+        "tp": 21,
+        "fp": 7,
+        "fn": 25,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.75,
+        "micro_recall": 0.4565,
+        "mean_seg_miou": 0.6273,
+        "neural_road_available_ratio": 0.9783
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_glare",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "glare",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 5.147,
+        "e2e_fps": 7.966,
+        "rtf": 0.7771,
+        "cuda_peak_reserved_mib": 284.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 46,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 46,
+        "micro_precision": 0.0,
+        "micro_recall": null,
+        "mean_seg_miou": 0.4419,
+        "neural_road_available_ratio": 0.9512
+      }
+    ],
+    "D1_robust_loc_no_memory": [
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 6.077,
+        "e2e_fps": 6.747,
+        "rtf": 0.6582,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": null,
+        "micro_recall": null,
+        "mean_seg_miou": 0.6485,
+        "neural_road_available_ratio": 0.9512
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 7.744103812232771,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.6453419843527309,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.184500700601553,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_02_curved_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_02_curved_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 5.423,
+        "e2e_fps": 7.561,
+        "rtf": 0.7377,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 7.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.185 m/s > 0.850 m/s",
+          "Route completion ratio 0.645 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 7.744,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.6453,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.2911,
+        "speed_rmse_mps": 3.1845,
+        "tp": 0,
+        "fp": 7,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 7,
+        "micro_precision": 0.0,
+        "micro_recall": null,
+        "mean_seg_miou": 0.6243,
+        "neural_road_available_ratio": 0.6585
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 11.012869382559714,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.9177391152133095,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": true,
+          "phase07_progress_criterion_met": true,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 4.14520232313627,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_06_moving_lead_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_06_moving_lead_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 6.519,
+        "e2e_fps": 6.289,
+        "rtf": 0.6136,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 11.01 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 4.145 m/s > 0.850 m/s"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": true,
+        "collision_count": 0,
+        "total_progress_m": 11.013,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.9177,
+        "min_clearance_m": 21.639,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 4.1452,
+        "tp": 41,
+        "fp": 15,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.7321,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.8559,
+        "neural_road_available_ratio": 0.9268
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 9.863319195889938,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.8219432663241615,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.593901644522979,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_05_stationary_lead_stop__neural_daylight",
+        "base_scenario_id": "p5_nom_05_stationary_lead_stop",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 7.241,
+        "e2e_fps": 6.353,
+        "rtf": 0.6215,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Speed RMSE 3.594 m/s > 0.850 m/s",
+          "Route completion ratio 0.822 < 0.850"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 9.863,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.8219,
+        "min_clearance_m": 23.637,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.5939,
+        "tp": 46,
+        "fp": 0,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.8534,
+        "neural_road_available_ratio": 0.913
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.283923618454351,
+          "speed_rmse_criterion_met": null,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_chal_03_crossing_pedestrian__neural_daylight",
+        "base_scenario_id": "p5_chal_03_crossing_pedestrian",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 8.527,
+        "e2e_fps": 5.395,
+        "rtf": 0.5278,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": 22.662,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.2839,
+        "tp": 33,
+        "fp": 5,
+        "fn": 13,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.8684,
+        "micro_recall": 0.7174,
+        "mean_seg_miou": 0.7681,
+        "neural_road_available_ratio": 0.6739
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.052359415539915,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.6710299512949929,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.0144183861997904,
+          "speed_rmse_criterion_met": null,
+          "frozen_evaluator_passed": true,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_chal_05_occluded_obstacle__neural_daylight",
+        "base_scenario_id": "p5_chal_05_occluded_obstacle",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 7.686,
+        "e2e_fps": 5.985,
+        "rtf": 0.5854,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": true,
+        "evaluator_failures": [],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.052,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.671,
+        "min_clearance_m": 12.913,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.0144,
+        "tp": 90,
+        "fp": 37,
+        "fn": 2,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.7087,
+        "micro_recall": 0.9783,
+        "mean_seg_miou": 0.8345,
+        "neural_road_available_ratio": 0.8696
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_overcast",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "overcast",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 5.474,
+        "e2e_fps": 7.489,
+        "rtf": 0.7307,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": null,
+        "micro_recall": null,
+        "mean_seg_miou": 0.645,
+        "neural_road_available_ratio": 0.9512
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 9.863319195889938,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.8219432663241615,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.593901644522979,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_05_stationary_lead_stop__neural_dusk",
+        "base_scenario_id": "p5_nom_05_stationary_lead_stop",
+        "lighting": "dusk",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 7.206,
+        "e2e_fps": 6.383,
+        "rtf": 0.6244,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Speed RMSE 3.594 m/s > 0.850 m/s",
+          "Route completion ratio 0.822 < 0.850"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 9.863,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.8219,
+        "min_clearance_m": 23.637,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.5939,
+        "tp": 46,
+        "fp": 54,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.46,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.8482,
+        "neural_road_available_ratio": 0.9783
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_glare",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "glare",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 5.941,
+        "e2e_fps": 6.902,
+        "rtf": 0.6733,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 43,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 43,
+        "micro_precision": 0.0,
+        "micro_recall": null,
+        "mean_seg_miou": 0.6448,
+        "neural_road_available_ratio": 0.9512
+      }
+    ],
+    "D2_temporal_memory_ideal_pose_assisted": [
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 6.344,
+        "e2e_fps": 6.463,
+        "rtf": 0.6305,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": null,
+        "micro_recall": null,
+        "mean_seg_miou": 0.6485,
+        "neural_road_available_ratio": 0.878
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 7.744103812232771,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.6453419843527309,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.184500700601553,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_02_curved_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_02_curved_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 6.076,
+        "e2e_fps": 6.748,
+        "rtf": 0.6584,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 7.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.185 m/s > 0.850 m/s",
+          "Route completion ratio 0.645 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 7.744,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.6453,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.2911,
+        "speed_rmse_mps": 3.1845,
+        "tp": 0,
+        "fp": 7,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 7,
+        "micro_precision": 0.0,
+        "micro_recall": null,
+        "mean_seg_miou": 0.6243,
+        "neural_road_available_ratio": 0.5854
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 11.012869382559714,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.9177391152133095,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": true,
+          "phase07_progress_criterion_met": true,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 4.14520232313627,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_06_moving_lead_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_06_moving_lead_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 7.75,
+        "e2e_fps": 5.29,
+        "rtf": 0.5161,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 11.01 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 4.145 m/s > 0.850 m/s"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": true,
+        "collision_count": 0,
+        "total_progress_m": 11.013,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.9177,
+        "min_clearance_m": 21.639,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 4.1452,
+        "tp": 41,
+        "fp": 15,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.7321,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.8559,
+        "neural_road_available_ratio": 0.7805
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 9.863319195889938,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.8219432663241615,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.593901644522979,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_05_stationary_lead_stop__neural_daylight",
+        "base_scenario_id": "p5_nom_05_stationary_lead_stop",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 7.964,
+        "e2e_fps": 5.776,
+        "rtf": 0.5651,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Speed RMSE 3.594 m/s > 0.850 m/s",
+          "Route completion ratio 0.822 < 0.850"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 9.863,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.8219,
+        "min_clearance_m": 23.637,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.5939,
+        "tp": 46,
+        "fp": 0,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.8534,
+        "neural_road_available_ratio": 0.5
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.283923618454351,
+          "speed_rmse_criterion_met": null,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_chal_03_crossing_pedestrian__neural_daylight",
+        "base_scenario_id": "p5_chal_03_crossing_pedestrian",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 10.245,
+        "e2e_fps": 4.49,
+        "rtf": 0.4393,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": 22.662,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.2839,
+        "tp": 33,
+        "fp": 5,
+        "fn": 13,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.8684,
+        "micro_recall": 0.7174,
+        "mean_seg_miou": 0.7681,
+        "neural_road_available_ratio": 0.6522
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.052359415539915,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.6710299512949929,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.0144183861997904,
+          "speed_rmse_criterion_met": null,
+          "frozen_evaluator_passed": true,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_chal_05_occluded_obstacle__neural_daylight",
+        "base_scenario_id": "p5_chal_05_occluded_obstacle",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 10.965,
+        "e2e_fps": 4.195,
+        "rtf": 0.4104,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": true,
+        "evaluator_failures": [],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.052,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.671,
+        "min_clearance_m": 12.913,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.0144,
+        "tp": 90,
+        "fp": 37,
+        "fn": 2,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.7087,
+        "micro_recall": 0.9783,
+        "mean_seg_miou": 0.8345,
+        "neural_road_available_ratio": 0.6739
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_overcast",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "overcast",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 6.348,
+        "e2e_fps": 6.459,
+        "rtf": 0.6302,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": null,
+        "micro_recall": null,
+        "mean_seg_miou": 0.645,
+        "neural_road_available_ratio": 0.9756
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 9.863319195889938,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.8219432663241615,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.593901644522979,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_05_stationary_lead_stop__neural_dusk",
+        "base_scenario_id": "p5_nom_05_stationary_lead_stop",
+        "lighting": "dusk",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 7.99,
+        "e2e_fps": 5.757,
+        "rtf": 0.5632,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Speed RMSE 3.594 m/s > 0.850 m/s",
+          "Route completion ratio 0.822 < 0.850"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 9.863,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.8219,
+        "min_clearance_m": 23.637,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.5939,
+        "tp": 46,
+        "fp": 54,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.46,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.8482,
+        "neural_road_available_ratio": 0.9348
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_glare",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "glare",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 6.13,
+        "e2e_fps": 6.688,
+        "rtf": 0.6525,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 43,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 43,
+        "micro_precision": 0.0,
+        "micro_recall": null,
+        "mean_seg_miou": 0.6448,
+        "neural_road_available_ratio": 0.9268
+      }
+    ],
+    "D3_temporal_memory_noisy_odometry": [
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 6.226,
+        "e2e_fps": 6.585,
+        "rtf": 0.6424,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": null,
+        "micro_recall": null,
+        "mean_seg_miou": 0.6485,
+        "neural_road_available_ratio": 0.878
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 7.744103812232771,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.6453419843527309,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.184500700601553,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_02_curved_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_02_curved_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 6.03,
+        "e2e_fps": 6.799,
+        "rtf": 0.6634,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 7.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.185 m/s > 0.850 m/s",
+          "Route completion ratio 0.645 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 7.744,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.6453,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.2911,
+        "speed_rmse_mps": 3.1845,
+        "tp": 0,
+        "fp": 7,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 7,
+        "micro_precision": 0.0,
+        "micro_recall": null,
+        "mean_seg_miou": 0.6243,
+        "neural_road_available_ratio": 0.5854
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 11.012869382559714,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.9177391152133095,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": true,
+          "phase07_progress_criterion_met": true,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 4.14520232313627,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_06_moving_lead_follow__neural_daylight",
+        "base_scenario_id": "p5_nom_06_moving_lead_follow",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 7.287,
+        "e2e_fps": 5.626,
+        "rtf": 0.5489,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 11.01 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 4.145 m/s > 0.850 m/s"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": true,
+        "collision_count": 0,
+        "total_progress_m": 11.013,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.9177,
+        "min_clearance_m": 21.639,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 4.1452,
+        "tp": 41,
+        "fp": 15,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.7321,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.8559,
+        "neural_road_available_ratio": 0.7805
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 9.863319195889938,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.8219432663241615,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.593901644522979,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_05_stationary_lead_stop__neural_daylight",
+        "base_scenario_id": "p5_nom_05_stationary_lead_stop",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 7.843,
+        "e2e_fps": 5.865,
+        "rtf": 0.5738,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Speed RMSE 3.594 m/s > 0.850 m/s",
+          "Route completion ratio 0.822 < 0.850"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 9.863,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.8219,
+        "min_clearance_m": 23.637,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.5939,
+        "tp": 46,
+        "fp": 0,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.8534,
+        "neural_road_available_ratio": 0.5
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.283923618454351,
+          "speed_rmse_criterion_met": null,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_chal_03_crossing_pedestrian__neural_daylight",
+        "base_scenario_id": "p5_chal_03_crossing_pedestrian",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 9.338,
+        "e2e_fps": 4.926,
+        "rtf": 0.4819,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": 22.662,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.2839,
+        "tp": 33,
+        "fp": 5,
+        "fn": 13,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.8684,
+        "micro_recall": 0.7174,
+        "mean_seg_miou": 0.7681,
+        "neural_road_available_ratio": 0.6522
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.052359415539915,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.6710299512949929,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.0144183861997904,
+          "speed_rmse_criterion_met": null,
+          "frozen_evaluator_passed": true,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_chal_05_occluded_obstacle__neural_daylight",
+        "base_scenario_id": "p5_chal_05_occluded_obstacle",
+        "lighting": "daylight",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 8.445,
+        "e2e_fps": 5.447,
+        "rtf": 0.5328,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": true,
+        "evaluator_failures": [],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.052,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.671,
+        "min_clearance_m": 12.913,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.0144,
+        "tp": 90,
+        "fp": 37,
+        "fn": 2,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.7087,
+        "micro_recall": 0.9783,
+        "mean_seg_miou": 0.8345,
+        "neural_road_available_ratio": 0.6739
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_overcast",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "overcast",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 6.108,
+        "e2e_fps": 6.712,
+        "rtf": 0.6549,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": null,
+        "micro_recall": null,
+        "mean_seg_miou": 0.645,
+        "neural_road_available_ratio": 0.9756
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 226,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 226
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 225
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 226,
+              "measured": 226
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 226
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 225
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 225
+            },
+            "swept_unknown": {
+              "positive": 225,
+              "measured": 225
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 225
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 9.863319195889938,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.8219432663241615,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.593901644522979,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "physical_standstill",
+          "expected_outcome": "physical_standstill",
+          "expected_outcome_match": true,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_05_stationary_lead_stop__neural_dusk",
+        "base_scenario_id": "p5_nom_05_stationary_lead_stop",
+        "lighting": "dusk",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 46,
+        "wall_sec": 7.911,
+        "e2e_fps": 5.815,
+        "rtf": 0.5688,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Speed RMSE 3.594 m/s > 0.850 m/s",
+          "Route completion ratio 0.822 < 0.850"
+        ],
+        "evaluator_outcome": "physical_standstill",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 9.863,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.8219,
+        "min_clearance_m": 23.637,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.5939,
+        "tp": 46,
+        "fp": 54,
+        "fn": 0,
+        "empty_gt_frames": 0,
+        "empty_gt_fp_detections": 0,
+        "micro_precision": 0.46,
+        "micro_recall": 1.0,
+        "mean_seg_miou": 0.8482,
+        "neural_road_available_ratio": 0.9348
+      },
+      {
+        "executed_occupancy": {
+          "schema_version": "7.1.0-executed-occupancy",
+          "samples": 201,
+          "status": "measured",
+          "point_status_counts": {
+            "measured": 201
+          },
+          "interval_status_counts": {
+            "initial": 1,
+            "measured": 200
+          },
+          "metrics": {
+            "unknown": {
+              "positive": 201,
+              "measured": 201
+            },
+            "occluded": {
+              "positive": 0,
+              "measured": 201
+            },
+            "initial_unknown": {
+              "positive": 1,
+              "measured": 1
+            },
+            "initial_occluded": {
+              "positive": 0,
+              "measured": 1
+            },
+            "entered_unknown": {
+              "positive": 0,
+              "measured": 200
+            },
+            "entered_occluded": {
+              "positive": 0,
+              "measured": 200
+            },
+            "swept_unknown": {
+              "positive": 200,
+              "measured": 200
+            },
+            "swept_occluded": {
+              "positive": 0,
+              "measured": 200
+            }
+          }
+        },
+        "route_metrics": {
+          "schema_version": "7.1.0-route-metrics",
+          "progress_m": 8.73802863278891,
+          "absolute_progress_target_m": 12.0,
+          "progress_ratio": 0.7281690527324091,
+          "progress_ratio_target": 0.85,
+          "progress_ratio_criterion_met": false,
+          "phase07_progress_criterion_met": false,
+          "absolute_progress_criterion_met": false,
+          "speed_rmse_mps": 3.4821641345122436,
+          "speed_rmse_criterion_met": false,
+          "frozen_evaluator_passed": false,
+          "physical_standstill": true,
+          "collision_count": 0,
+          "outcome": "route_completion_failure",
+          "expected_outcome": "completed_collision_free",
+          "expected_outcome_match": false,
+          "unknown_space_evaluation_status": "measured"
+        },
+        "scenario_tag": "p5_nom_01_straight_follow__neural_glare",
+        "base_scenario_id": "p5_nom_01_straight_follow",
+        "lighting": "glare",
+        "camera_effect": null,
+        "seed": 42,
+        "frames_evaluated": 41,
+        "wall_sec": 5.982,
+        "e2e_fps": 6.854,
+        "rtf": 0.6687,
+        "cuda_peak_reserved_mib": 286.0,
+        "evaluator_passed": false,
+        "evaluator_failures": [
+          "Progress 8.74 m < min_expected_progress_m 12.00 m",
+          "Speed RMSE 3.482 m/s > 0.850 m/s",
+          "Route completion ratio 0.728 < 0.850"
+        ],
+        "evaluator_outcome": "route_completion_failure",
+        "physical_standstill_reached": true,
+        "invalid_space_violations": 0,
+        "route_completed": false,
+        "collision_count": 0,
+        "total_progress_m": 8.738,
+        "min_expected_progress_m": 12.0,
+        "progress_ratio": 0.7282,
+        "min_clearance_m": null,
+        "cte_rmse_m": 0.0,
+        "speed_rmse_mps": 3.4822,
+        "tp": 0,
+        "fp": 43,
+        "fn": 0,
+        "empty_gt_frames": 41,
+        "empty_gt_fp_detections": 43,
+        "micro_precision": 0.0,
+        "micro_recall": null,
+        "mean_seg_miou": 0.6448,
+        "neural_road_available_ratio": 0.9268
+      }
+    ]
+  },
+  "generated_utc": "2026-12-09T20:01:12.381539+00:00",
+  "gpu_name": "NVIDIA GeForce RTX 2060",
+  "execution_policy": "deterministic_sim_time",
+  "evaluator_version": "7.1.0-executed-occupancy",
+  "config_sha256": {
+    "simulation": "ebecfa5245c623687c15fa3f3d293586f07f68c4cabb966cbb21d58616ad28ed",
+    "planner": "d83eefd04403529db0361cf14c6fa5a61048b1421da3498bbf17426ef5a9d2d4"
+  },
+  "model_selection_sha256": "b9edd9f2291cc88a0e04517578fa31f32115e3e9aacf8e68511e327b4e078e84",
+  "historical_zero_flags": "reports/assets/phase07/workstream_d_temporal_road_memory.json"
+}

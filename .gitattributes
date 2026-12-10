@@ -1,0 +1,5 @@
+* text=auto eol=lf
+/configs/phase04_planning.yaml -text
+/configs/phase05_simulator.yaml -text
+/reports/assets/phase05/scenario_manifests.json -text
+/reports/assets/phase05/scenario_manifests_v5_1_lossless.json -text

@@ -1,0 +1,70 @@
+# AURA Drive — Phase 03 Controlled Calibration, Pose & Held-Out Evaluation Data Plan
+schema_version: "3.0"
+phase: "phase03"
+data_root: "data/raw/phase03"
+download_budget_bytes: 2147483648  # 2.0 GiB hard cap (Phase 03 additional downloads)
+
+kitti_official_metadata:
+  dataset_name: "KITTI Object Tracking & Raw Calibration Metadata"
+  license: "CC-BY-NC-SA-3.0 (Non-commercial academic/research evaluation only; do not redistribute)"
+  restriction_class: "non_commercial_research_only"
+  source_base: "https://s3.eu-central-1.amazonaws.com/avg-kitti"
+  tracking_archives:
+    calib:
+      url: "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_tracking_calib.zip"
+      role: "verified_camera_intrinsics_rectification_velo_imu_extrinsics"
+    label_2:
+      url: "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_tracking_label_2.zip"
+      role: "independent_3d_ground_truth_boxes_and_cyclist_labels"
+    oxts:
+      url: "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_tracking_oxts.zip"
+      role: "verified_10hz_gps_imu_ego_poses"
+  raw_calib_archives:
+    "2011_09_26":
+      url: "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_26_calib.zip"
+      role: "verified_kitti_raw_calib_for_eigen_lidar_eval"
+    "2011_09_28":
+      url: "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_28_calib.zip"
+      role: "verified_kitti_raw_calib_for_eigen_lidar_dev"
+    "2011_09_30":
+      url: "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_30_calib.zip"
+      role: "verified_kitti_raw_calib_for_eigen_lidar_eval"
+    "2011_10_03":
+      url: "https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_10_03_calib.zip"
+      role: "verified_kitti_raw_calib_for_eigen_lidar_dev_and_eval"
+
+kitti_disjoint_final_eval_sequences:
+  dataset_name: "KITTI Object Tracking Held-Out Drive-Disjoint Final Eval Sequences"
+  source_url: "https://huggingface.co/datasets/trackbench/kitti_tracking"
+  revision: "771bcacef7a3"
+  license: "CC-BY-NC-SA-3.0 (Non-commercial academic/research evaluation only; do not redistribute)"
+  restriction_class: "non_commercial_research_only"
+  sequences:
+    "0012":
+      hf_filename: "frames/0012.tar"
+      frames: 78
+      resolution_wh: [1242, 375]
+      role: "untouched_drive_disjoint_final_eval_compact_mixed_classes"
+      notes: "Disjoint from Phase 02 dev (0014) and Phase 02 regression (0000); contains cars, pedestrians, and cyclists."
+    "0002":
+      hf_filename: "frames/0002.tar"
+      frames: 233
+      resolution_wh: [1242, 375]
+      role: "untouched_drive_disjoint_final_eval_primary_urban"
+      notes: "Disjoint from Phase 02 dev (0014) and Phase 02 regression (0000); contains 1,032 cars, 180 pedestrians, 110 vans, 75 cyclists, 84 trucks."
+
+comma2k19_pose_metadata:
+  dataset_name: "comma2k19 Example_1 Global Pose & Camera Reference Metadata"
+  source_url: "https://github.com/commaai/comma2k19"
+  license: "MIT"
+  restriction_class: "permissive_mit"
+  revision: "4c7f1a6e1957745beadc1def0e7225f559b09a2a"
+  clip_id: "b0c9d2329ad1606b|2018-08-02--08-34-47/40"
+  local_target_dir: "comma2k19_pose/comma2k19_day_highway"
+  files:
+    frame_positions: "https://raw.githubusercontent.com/commaai/comma2k19/4c7f1a6e1957745beadc1def0e7225f559b09a2a/Example_1/b0c9d2329ad1606b%7C2018-08-02--08-34-47/40/global_pose/frame_positions"
+    frame_orientations: "https://raw.githubusercontent.com/commaai/comma2k19/4c7f1a6e1957745beadc1def0e7225f559b09a2a/Example_1/b0c9d2329ad1606b%7C2018-08-02--08-34-47/40/global_pose/frame_orientations"
+    frame_velocities: "https://raw.githubusercontent.com/commaai/comma2k19/4c7f1a6e1957745beadc1def0e7225f559b09a2a/Example_1/b0c9d2329ad1606b%7C2018-08-02--08-34-47/40/global_pose/frame_velocities"
+    frame_times: "https://raw.githubusercontent.com/commaai/comma2k19/4c7f1a6e1957745beadc1def0e7225f559b09a2a/Example_1/b0c9d2329ad1606b%7C2018-08-02--08-34-47/40/global_pose/frame_times"
+    frame_gps_times: "https://raw.githubusercontent.com/commaai/comma2k19/4c7f1a6e1957745beadc1def0e7225f559b09a2a/Example_1/b0c9d2329ad1606b%7C2018-08-02--08-34-47/40/global_pose/frame_gps_times"
+    camera_py_ref: "https://raw.githubusercontent.com/commaai/comma2k19/4c7f1a6e1957745beadc1def0e7225f559b09a2a/utils/camera.py"

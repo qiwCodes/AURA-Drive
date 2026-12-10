@@ -1,0 +1,269 @@
+schema_version: 3.0.0
+coordinate_convention:
+  image: u right (+x_px), v down (+y_px), top-left origin
+  camera_opencv: x right, y down, z forward (optical axis)
+  vehicle: x forward, y left, z up (ground plane z = 0)
+profiles:
+  comma2k19_eon_nominal:
+    camera_id: comma2k19_eon_nominal
+    dataset: comma2k19
+    role: continuous_highway_non_metric_spatial_visualization_and_temporal_lane_eval
+    calibration_status: estimated
+    spatial_mode_capability: non_metric
+    native_resolution_wh:
+    - 1164
+    - 874
+    intrinsic_matrix_K:
+    - - 910.0
+      - 0.0
+      - 582.0
+    - - 0.0
+      - 910.0
+      - 437.0
+    - - 0.0
+      - 0.0
+      - 1.0
+    distortion_model: unknown_unrectified_nominal_pinhole
+    distortion_coefficients:
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    rectification_status: nominal_unverified
+    vehicle_coordinate_convention: x_forward_y_left_z_up_nominal_windshield_prior
+    dataset_native_camera_convention: comma2k19_view_x_right_y_down_z_forward_device_x_fwd_y_right_z_down
+    camera_height_m: 1.22
+    camera_height_provenance: UNMEASURED_NOMINAL_PRIOR_ONLY_NON_METRIC (comma2k19
+      does not supply per-vehicle camera height)
+    camera_position_in_vehicle_m:
+    - 0.0
+    - 0.0
+    - 1.22
+    extrinsics_cam_from_vehicle_4x4:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 1.22
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    extrinsics_vehicle_from_cam_4x4:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - -0.0
+      - -0.0
+      - -0.0
+    - - -0.0
+      - -1.0
+      - -0.0
+      - 1.22
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    pitch_rad: 0.0
+    roll_rad: 0.0
+    yaw_rad: 0.0
+    ground_plane_vehicle:
+      normal:
+      - 0.0
+      - 0.0
+      - 1.0
+      offset_d: 0.0
+      definition: nominal flat ground prior (NON-METRIC)
+    ground_plane_camera:
+      normal:
+      - 0.0
+      - -1.0
+      - 0.0
+      offset_d: 1.22
+      definition: nominal flat ground prior (NON-METRIC)
+    has_visible_ego_hood: true
+    ego_hood_roi_norm:
+      y_min: 0.72
+      y_max: 1.0
+      x_min: 0.0
+      x_max: 1.0
+      polygon_xy_norm:
+      - - 0.0
+        - 0.8
+      - - 0.22
+        - 0.74
+      - - 0.5
+        - 0.72
+      - - 0.78
+        - 0.74
+      - - 1.0
+        - 0.8
+      - - 1.0
+        - 1.0
+      - - 0.0
+        - 1.0
+      notes: Verified visible windshield/dashboard/hood region for comma2k19 EON dashcam
+        mount (b0c9d2329ad1606b); combined with my_car segmentation and geometric
+        plausibility checks.
+    calibration_source: commaai/comma2k19 utils/camera.py @ 4c7f1a6e1957 (nominal
+      f=910, cx=582, cy=437; extrinsics unmeasured)
+    calibration_uncertainty:
+      focal_sigma_px: 25.0
+      principal_point_sigma_px: 15.0
+      camera_height_sigma_m: 0.25
+      pitch_sigma_rad: 0.034907
+      roll_sigma_rad: 0.02618
+      ground_slope_sigma_rad: 0.02618
+      notes: Extrinsics are unmeasured priors; MUST operate in NON_METRIC visualization
+        mode and NEVER claim calibrated metric localization.
+    validity_range_m:
+      min_x_m: 4.0
+      max_reliable_x_m: 35.0
+      max_eval_x_m: 50.0
+      max_abs_y_m: 12.0
+  synthetic_pinhole_benchmark:
+    camera_id: synthetic_pinhole_benchmark
+    dataset: synthetic_analytical
+    role: protocol_A_analytical_round_trip_and_uncertainty_verification
+    calibration_status: verified
+    spatial_mode_capability: metric_estimated
+    native_resolution_wh:
+    - 1280
+    - 720
+    intrinsic_matrix_K:
+    - - 800.0
+      - 0.0
+      - 640.0
+    - - 0.0
+      - 800.0
+      - 360.0
+    - - 0.0
+      - 0.0
+      - 1.0
+    distortion_model: ideal_pinhole_zero_distortion
+    distortion_coefficients:
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    rectification_status: ideal_synthetic
+    vehicle_coordinate_convention: x_forward_y_left_z_up
+    dataset_native_camera_convention: opencv_x_right_y_down_z_forward
+    camera_height_m: 1.5
+    camera_height_provenance: exact_analytical_definition
+    camera_position_in_vehicle_m:
+    - 1.2
+    - 0.0
+    - 1.5
+    extrinsics_cam_from_vehicle_4x4:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -0.04997917
+      - 0.0
+      - -0.99875026
+      - 1.55810039
+    - - 0.99875026
+      - 0.0
+      - -0.04997917
+      - -1.12353156
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    extrinsics_vehicle_from_cam_4x4:
+    - - 0.0
+      - -0.04997917
+      - 0.99875026
+      - 1.2
+    - - -1.0
+      - -0.0
+      - -0.0
+      - -0.0
+    - - -0.0
+      - -0.99875026
+      - -0.04997917
+      - 1.5
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    pitch_rad: 0.05
+    roll_rad: 0.0
+    yaw_rad: 0.0
+    ground_plane_vehicle:
+      normal:
+      - 0.0
+      - 0.0
+      - 1.0
+      offset_d: 0.0
+      definition: exact z_vehicle = 0
+    ground_plane_camera:
+      normal:
+      - 0.0
+      - -0.99875026
+      - -0.04997917
+      offset_d: 1.5
+      definition: exact analytical plane
+    has_visible_ego_hood: false
+    ego_hood_roi_norm: null
+    calibration_source: Analytical synthetic specification (exact zero-noise reference)
+    calibration_uncertainty:
+      focal_sigma_px: 0.0
+      principal_point_sigma_px: 0.0
+      camera_height_sigma_m: 0.0
+      pitch_sigma_rad: 0.0
+      roll_sigma_rad: 0.0
+      ground_slope_sigma_rad: 0.0
+    validity_range_m:
+      min_x_m: 2.0
+      max_reliable_x_m: 50.0
+      max_eval_x_m: 80.0
+      max_abs_y_m: 20.0
+  uncalibrated_missing_fallback:
+    camera_id: uncalibrated_missing_fallback
+    dataset: generic_uncalibrated
+    role: missing_calibration_fallback_demonstration_and_testing
+    calibration_status: missing
+    spatial_mode_capability: image_plane_only
+    native_resolution_wh: null
+    intrinsic_matrix_K: null
+    distortion_model: unknown
+    distortion_coefficients: null
+    rectification_status: unknown
+    vehicle_coordinate_convention: x_forward_y_left_z_up
+    dataset_native_camera_convention: unknown
+    camera_height_m: null
+    camera_height_provenance: unavailable
+    camera_position_in_vehicle_m: null
+    extrinsics_cam_from_vehicle_4x4: null
+    extrinsics_vehicle_from_cam_4x4: null
+    pitch_rad: null
+    roll_rad: null
+    yaw_rad: null
+    ground_plane_vehicle:
+      normal:
+      - 0.0
+      - 0.0
+      - 1.0
+      offset_d: 0.0
+      definition: uncalibrated_unavailable
+    ground_plane_camera: null
+    has_visible_ego_hood: false
+    ego_hood_roi_norm: null
+    calibration_source: none (explicit missing-calibration fallback)
+    calibration_uncertainty:
+      notes: Calibration absent; metric projection strictly prohibited.
+    validity_range_m: null

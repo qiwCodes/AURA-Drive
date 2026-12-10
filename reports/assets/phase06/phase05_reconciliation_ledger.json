@@ -1,0 +1,18 @@
+{
+  "schema_version": "6.0.0-reconciliation-gate",
+  "scope": "public Phase 05 archive inventory",
+  "generated_at_utc": "2026-12-08T12:54:47.974965+00:00",
+  "f01_provenance": {
+    "final_r516_commit_date": "2026-12-08T17:24:24+07:00",
+    "phase05_artifact_provenance": [
+      {
+        "artifact": "reports/assets/phase05/phase05_eval_results.json",
+        "sha256": "0c7d936e2c0a862f6f59f57407279f11378c6ddccd3c98e45697218a88daf316"
+      },
+      {
+        "artifact": "reports/assets/phase05/neural_camera_eval_results.json",
+        "sha256": "24b81a63faa86f261c094110d778de9d5441df670796a0672534e6302b3e1a23"
+      }
+    ]
+  }
+}
